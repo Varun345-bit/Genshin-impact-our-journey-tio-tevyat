@@ -23,6 +23,12 @@ export default function Paimon() {
     return () => seen.disconnect();
   }, [path]);
 
+  // The speech bubble goes away after a few seconds so it doesn't cover the page.
+  useEffect(() => {
+    const timer = setTimeout(() => setLine(""), 4000);
+    return () => clearTimeout(timer);
+  }, [line, spot]);
+
   return (
     <div className={`guide spot-${spot % 4}`}>
       {!quiet && line && <p key={line} aria-live="polite">{line}</p>}

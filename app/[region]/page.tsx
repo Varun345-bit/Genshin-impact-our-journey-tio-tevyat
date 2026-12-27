@@ -21,6 +21,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
     <main className="page" style={{ "--accent": g.color } as React.CSSProperties}>
       <Particles region={g.slug} color={g.color} />
       <header data-paimon={`This is ${g.name}! Scroll down and Paimon will show you around.`} className="region-hero" style={g.bg ? { backgroundImage: `url("${g.bg}")` } : undefined}>
+        <img className="emblem" src={`/nations/${g.slug}.png`} alt="" />
         <h1>{g.name}</h1>
         <img className="element" src={`/elements/${g.element}-element-genshin-impact-wiki-guide.png`} alt={g.element} />
       </header>

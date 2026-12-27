@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import Title from "./Title";
-import Cutscene from "./Cutscene";
+import Intro from "./Intro";
 import { regions } from "./data/regions";
+import { history } from "./data/history";
 
 const deeds = [
   ["Conquered", "Came from the sea of stars, took the world from the dragons and the Seven Sovereigns, and remade it."],
@@ -32,16 +32,6 @@ const shades = [
     more: ["In her Temple of Space she preserved pieces of fallen civilizations.", "During the Cataclysm she trapped the twins in crimson cubes and kept one of them in the temple.", "She later abandoned the temple and defected from Celestia to the Traveler’s sibling.", "Her authority was revoked, but she kept part of it to help the sibling build a new world."] },
 ];
 
-// [title, text, who is still shown: both, aether, or awake]
-const history = [
-  ["The dragon age", "Seven elemental Sovereigns rule Teyvat.", "both"],
-  ["The heavens arrive", "The Primordial One and its Shades defeat the dragons and reshape the world for humanity.", "both"],
-  ["Heaven's rules", "Celestia watches over humankind. When a civilization oversteps, divine nails fall from the sky.", "both"],
-  ["The Archon War", "Gods fight for seven seats granted by Celestia. The winners become the Archons.", "both"],
-  ["The Cataclysm", "Khaenri'ah falls. As the twins try to leave, an unknown god stops them and takes Lumine.", "aether"],
-  ["The Traveler wakes", "Some five hundred years later Aether wakes alone, meets Paimon and begins to search.", "awake"],
-];
-
 // Change this to "portal", "slash" or "none".
 const CARD_EFFECT: "portal" | "slash" | "none" = "portal";
 const effects = {
@@ -54,6 +44,10 @@ export default function Home() {
 
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
+    const card = () => ref.current!.querySelector<HTMLElement>(".panel")!.offsetHeight;
+    // Scroll distance per card: its height plus the pause set in globals.css.
+    const step = () => card() + parseFloat(getComputedStyle(ref.current!.querySelector(".panel")!).marginBottom);
     const media = gsap.matchMedia(ref);
     media.add("(prefers-reduced-motion: no-preference)", () => {
       gsap.utils.toArray<HTMLElement>(".reveal").forEach((el) => {
@@ -69,7 +63,7 @@ export default function Home() {
       const [from, to] = effects[CARD_EFFECT];
       gsap.utils.toArray<HTMLElement>(".panel .face").slice(1).forEach((face, i) => {
         gsap.fromTo(face, { clipPath: from }, { clipPath: to, ease: "none",
-          scrollTrigger: { trigger: ".stack", start: () => `top+=${i * innerHeight} top`, end: () => `+=${innerHeight}`, scrub: true, invalidateOnRefresh: true } });
+          scrollTrigger: { trigger: ".stack", start: () => `top+=${(i + 1) * step() - card()} top`, end: () => `+=${card()}`, scrub: true, invalidateOnRefresh: true } });
       });
     });
     // Text rises into place when its card comes into view.
@@ -79,10 +73,13 @@ export default function Home() {
     );
     ref.current!.querySelectorAll(".panel").forEach((el) => shown.observe(el));
     // The logo appears after the title, and the twins change as history moves.
-    ScrollTrigger.create({ trigger: ".cutscene", start: "top 60%", end: "max", toggleClass: { targets: ".logo", className: "show" } });
+    ScrollTrigger.create({ trigger: ".intro", start: "15% top", end: "max", toggleClass: { targets: ".logo", className: "show" } });
     const twins = ref.current!.querySelector<HTMLElement>(".twins")!;
-    gsap.utils.toArray<HTMLElement>(".history li").forEach((li) => {
-      const set = () => { twins.dataset.state = li.dataset.state; };
+    gsap.utils.toArray<HTMLElement>(".history ol > li").forEach((li) => {
+      const set = () => {
+        twins.dataset.state = li.dataset.state;
+        li.parentElement!.closest<HTMLElement>(".history")!.style.setProperty("--era", li.dataset.color!);
+      };
       ScrollTrigger.create({ trigger: li, start: "top 60%", end: "bottom 60%", onEnter: set, onEnterBack: set });
     });
     return () => { shown.disconnect(); media.revert(); ScrollTrigger.getAll().forEach((t) => t.kill()); };
@@ -91,8 +88,7 @@ export default function Home() {
   return (
     <main className="home" ref={ref}>
       <div className="logo" aria-hidden>GENSHIN<span>IMPACT</span></div>
-      <div className="hero"><Title /></div>
-      <Cutscene />
+      <Intro />
 
       <div className="stack">
         <section className="panel heaven" data-paimon="Those are the Heavenly Principles... Paimon gets shivers!">
@@ -146,7 +142,26 @@ export default function Home() {
             <img className="t-lumine" src="/art/lumine-sleep.webp" alt="Lumine asleep" />
           </div>
           <ol>
-            {history.map(([t, d, state]) => <li key={t} data-state={state}><h3>{t}</h3><p>{d}</p></li>)}
+            {history.map((h, n) => (
+              <li key={h.title} data-state={h.who} data-color={h.color} className="reveal" style={{ "--c": h.color } as React.CSSProperties}>
+                <div className="era-art" style={{ backgroundImage: `url(/art/${h.art}.webp)` }}>
+                  <b>{n + 1}</b><span>{h.when}</span>
+                </div>
+                <h3>{h.title}</h3>
+                <p>{h.text}</p>
+                <ul>{h.points.map((x) => <li key={x}>{x}</li>)}</ul>
+                {h.nations && (
+                  <div className="era-nations">
+                    {h.nations.map(([slug, line]) => (
+                      <Link key={slug} href={`/${slug}`}>
+                        <img src={`/nations/${slug}.png`} alt={slug} />
+                        <small>{line}</small>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </li>
+            ))}
           </ol>
         </div>
       </section>
@@ -156,10 +171,11 @@ export default function Home() {
         {regions.map((g) => (
           <Link key={g.slug} href={`/${g.slug}`} className="reveal nation"
             style={{ "--accent": g.color, backgroundImage: g.bg ? `linear-gradient(90deg,#0b1026ee,#0b102600 70%),url(${g.bg})` : undefined } as React.CSSProperties}>
+            <img className="emblem" src={`/nations/${g.slug}.png`} alt="" />
             <h3>{g.name}</h3><span>{g.chapter}</span>
           </Link>
         ))}
-        <footer>Fan-made site, not affiliated with HoYoverse.</footer>
+        <footer>Fan-made site, not affiliated with HoYoverse. Lore summarized from the Genshin Impact Wiki.</footer>
       </section>
     </main>
   );

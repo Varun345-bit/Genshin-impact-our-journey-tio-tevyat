@@ -73,16 +73,18 @@ export default function Title() {
 
     logos.forEach((img) => (img.onload = build));
     build();
-    addEventListener("resize", build);
+    // Phones fire "resize" when the address bar moves, so only rebuild on width changes.
+    let width = innerWidth;
+    const resize = () => { if (innerWidth !== width) { width = innerWidth; build(); } };
+    addEventListener("resize", resize);
     frame = requestAnimationFrame(draw);
-    return () => { cancelAnimationFrame(frame); removeEventListener("resize", build); };
+    return () => { cancelAnimationFrame(frame); removeEventListener("resize", resize); };
   }, []);
 
   return (
     <header className="title" data-paimon="Hi Traveler! I'm Paimon. Scroll down and follow me!">
       <h1 className="sr">Genshin Impact 原神</h1>
       <canvas ref={ref} aria-hidden />
-      <p>Scroll to begin</p>
     </header>
   );
 }

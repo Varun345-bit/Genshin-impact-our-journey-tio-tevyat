@@ -8,20 +8,30 @@ import Title from "./Title";
 import Cutscene from "./Cutscene";
 import { regions } from "./data/regions";
 
-const shades = [
-  { id: "istaroth", name: "Istaroth", domain: "Time", color: "#fde68a",
-    text: "The Ruler of Time, also called Tokoyo Ookami and Kairos.",
-    more: ["Mondstadt once worshipped her beside Barbatos, and her blessing helped the small wind spirit rise.", "When Enkanomiya sank into darkness, she was the one power that still answered its people.", "Her memory survives in the phrase “the winds of time”."] },
-  { id: "ronova", name: "Ronova", domain: "Death", color: "#fca5a5",
-    text: "The Ruler of Death, who watches through a crimson rift filled with eyes.",
-    more: ["She had the Lord of the Night found the Night Kingdom to repair Natlan’s Ley Lines, and was censured for overstepping.", "The first Pyro Archon borrowed her power, at a price paid in lives.", "During the Cataclysm she cursed pure-blooded Khaenri’ahns with immortality."] },
-  { id: "naberius", name: "Naberius", domain: "Life", color: "#93c5fd",
-    text: "The Ruler of Life, who shaped plants, animals and humankind.",
-    more: ["After the Hydro Dragon lost its throne, she created Egeria as the new heart of the sea.", "Her heart later lay hidden until Rhinedottir found it and consumed it, joining the two beings."] },
-  { id: "asmoday", name: "Asmoday", domain: "Space", color: "#fdba74",
-    text: "The Sustainer of Heavenly Principles, who barred the twins’ way.",
-    more: ["When the twins tried to leave Teyvat, she trapped them in crimson cubes.", "The Traveler slept for five hundred years and woke with their powers sealed and their sibling gone.", "Where she is now is unknown."] },
+const deeds = [
+  ["Conquered", "Came from the sea of stars, took the world from the dragons and the Seven Sovereigns, and remade it."],
+  ["Made the law", "Wrote the rules of Teyvat, including a fate that its natives cannot escape."],
+  ["Gave power", "Created Visions, and after the War of Funerary Flame, the Gnoses and the Seven Archons."],
+  ["Punished", "Cast down Celestial Nails against corruption, forbidden knowledge and defiant civilizations."],
+  ["Fell silent", "Wounded by Nibelung and later cursed, they slept for five hundred years after the Cataclysm."],
+  ["Awoke", "Anastasya fired an arrow at Celestia to slay them, and they stirred."],
 ];
+
+const shades = [
+  { id: "istaroth", name: "Istaroth", domain: "Time", color: "#fde68a", epithet: "She remembers all, and lets all be forgotten",
+    text: "Ruler of Time, also called Tokoyo Ookami and Kairos. To her every life is equal, and she is forever looking for ways to pass the time.",
+    more: ["She sometimes changes the course of history, often in favor of gods and mortals. Whether from kindness or boredom is unclear.", "Mondstadt, Enkanomiya, Arcadia and Hyperborea have worshipped her.", "When Enkanomiya sank into darkness, she was the one power that still answered.", "Today she is nearly forgotten, surviving in the phrase “the winds of time”."] },
+  { id: "ronova", name: "Ronova", domain: "Death", color: "#fca5a5", epithet: "Before her, death takes whatever shape she chooses",
+    text: "Ruler of Death. She can define how anything in Teyvat dies, or deny death altogether, and watches through a crimson rift of six eyes.",
+    more: ["She once sang with the angels, then grew curious about mortal lives and deaths.", "Out of love and to make amends, she helped Natlan set its rules and guided the Lord of the Night in founding the Night Kingdom.", "The Heavenly Principles censured her for overstepping, and she grew indifferent.", "She cursed the pure-blooded Khaenri’ahns with immortality."] },
+  { id: "naberius", name: "Naberius", domain: "Life", color: "#93c5fd", epithet: "Her compassion was revered from Hyperborea to Sal Vindagnyr",
+    text: "Ruler of Life, who shaped plants, animals and humankind.",
+    more: ["After the Hydro Dragon lost its throne, she created Egeria as the new heart of the sea.", "Rhinedottir devoured her heart, and Naberius lost her freedom to act.", "Her consciousness remains, disapproving of how Rhinedottir uses her power.", "She has no body now, but her shadow still follows Rhinedottir’s."] },
+  { id: "asmoday", name: "Asmoday", domain: "Space", color: "#fdba74", epithet: "The Sustainer who turned against heaven",
+    text: "Ruler of Space. She barred the twins’ way, and later became the only Shade to openly oppose her creator.",
+    more: ["In her Temple of Space she preserved pieces of fallen civilizations.", "During the Cataclysm she trapped the twins in crimson cubes and kept one of them in the temple.", "She later abandoned the temple and defected from Celestia to the Traveler’s sibling.", "Her authority was revoked, but she kept part of it to help the sibling build a new world."] },
+];
+
 // [title, text, who is still shown: both, aether, or awake]
 const history = [
   ["The dragon age", "Seven elemental Sovereigns rule Teyvat.", "both"],
@@ -31,6 +41,13 @@ const history = [
   ["The Cataclysm", "Khaenri'ah falls. As the twins try to leave, an unknown god stops them and takes Lumine.", "aether"],
   ["The Traveler wakes", "Some five hundred years later Aether wakes alone, meets Paimon and begins to search.", "awake"],
 ];
+
+// Change this to "portal", "slash" or "none".
+const CARD_EFFECT: "portal" | "slash" | "none" = "portal";
+const effects = {
+  portal: ["circle(12% at 50% 40%)", "circle(150% at 50% 40%)"],
+  slash: ["polygon(0% 45%, 100% 0%, 100% 0%, 0% 45%)", "polygon(0% 0%, 100% 0%, 100% 145%, 0% 190%)"],
+};
 
 export default function Home() {
   const ref = useRef<HTMLElement>(null);
@@ -46,13 +63,21 @@ export default function Home() {
         gsap.fromTo(el, { yPercent: -10 }, { yPercent: 10, ease: "none", scrollTrigger: { trigger: el.parentElement, scrub: true } });
       });
     });
-    // Each card shrinks and darkens as the next one slides over it.
+    // How each new card arrives. The card underneath stays fully visible.
     media.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap.utils.toArray<HTMLElement>(".panel .face").slice(0, -1).forEach((face, i) => {
-        gsap.to(face, { scale: 0.9, filter: "brightness(0.4)", ease: "none",
+      if (CARD_EFFECT === "none") return;
+      const [from, to] = effects[CARD_EFFECT];
+      gsap.utils.toArray<HTMLElement>(".panel .face").slice(1).forEach((face, i) => {
+        gsap.fromTo(face, { clipPath: from }, { clipPath: to, ease: "none",
           scrollTrigger: { trigger: ".stack", start: () => `top+=${i * innerHeight} top`, end: () => `+=${innerHeight}`, scrub: true, invalidateOnRefresh: true } });
       });
     });
+    // Text rises into place when its card comes into view.
+    const shown = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("seen")),
+      { threshold: 0.6 },
+    );
+    ref.current!.querySelectorAll(".panel").forEach((el) => shown.observe(el));
     // The logo appears after the title, and the twins change as history moves.
     ScrollTrigger.create({ trigger: ".cutscene", start: "top 60%", end: "max", toggleClass: { targets: ".logo", className: "show" } });
     const twins = ref.current!.querySelector<HTMLElement>(".twins")!;
@@ -60,7 +85,7 @@ export default function Home() {
       const set = () => { twins.dataset.state = li.dataset.state; };
       ScrollTrigger.create({ trigger: li, start: "top 60%", end: "bottom 60%", onEnter: set, onEnterBack: set });
     });
-    return () => { media.revert(); ScrollTrigger.getAll().forEach((t) => t.kill()); };
+    return () => { shown.disconnect(); media.revert(); ScrollTrigger.getAll().forEach((t) => t.kill()); };
   }, []);
 
   return (
@@ -70,12 +95,26 @@ export default function Home() {
       <Cutscene />
 
       <div className="stack">
-        <section className="panel" data-paimon="Those are the Heavenly Principles... Paimon gets shivers!">
+        <section className="panel heaven" data-paimon="Those are the Heavenly Principles... Paimon gets shivers!">
           <div className="face">
             <img src="/art/principles.webp" alt="A golden hand beneath a crown, holding seven chess pieces" />
-            <div className="words">
-              <h2>The Heavenly Principles</h2>
-              <p>They rule from Celestia. To win the war against the dragons, they created four Shades.</p>
+            <div className="rays" />
+            <div className="crown">
+              <span className="rise">The First Descender</span>
+              <h2 className="rise">The Heavenly Principles</h2>
+              <p className="rise">Makers of the world as Teyvat knows it. They claim to love humanity, and call that love a curse.</p>
+            </div>
+          </div>
+        </section>
+        <section className="panel heaven" data-paimon="Look at everything they did...">
+          <div className="face">
+            <img className="dim" src="/art/principles.webp" alt="" />
+            <div className="crown">
+              <h2 className="rise">What heaven has done</h2>
+              <ol className="deeds">
+                {deeds.map(([t, d]) => <li key={t} className="rise"><h3>{t}</h3>{d}</li>)}
+              </ol>
+              <p className="rise">To create them was not enough. To win their war, they made four shining Shades of themselves.</p>
             </div>
           </div>
         </section>
@@ -83,10 +122,12 @@ export default function Home() {
           <section key={x.id} className="panel" data-paimon={`${x.name}, the Shade of ${x.domain}!`}>
             <div className="face" style={{ "--accent": x.color } as React.CSSProperties}>
               <img src={`/art/${x.id}.webp`} alt={x.name} />
+              <span className="mark" aria-hidden>{x.domain}</span>
               <div className="words">
                 <span className="domain">Shade of {x.domain}</span>
-                <h2>{x.name}</h2>
-                <p>{x.text}</p>
+                <h2 className="rise">{x.name}</h2>
+                <p className="epithet rise">{x.epithet}</p>
+                <p className="rise">{x.text}</p>
                 <details>
                   <summary>Read her story</summary>
                   <ul>{x.more.map((m) => <li key={m}>{m}</li>)}</ul>

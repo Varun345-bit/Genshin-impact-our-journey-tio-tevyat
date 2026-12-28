@@ -357,3 +357,41 @@ html::-webkit-scrollbar,.home *::-webkit-scrollbar,.wheel .ring::-webkit-scrollb
 /* Show each era picture in full. */
 .history .era-art{height:auto;aspect-ratio:16/9}
 .history .era-art::after{background:linear-gradient(transparent 70%,#0b1026)}
+/* ---- Character wheel: bigger art ---- */
+.nopic{display:grid;place-items:center;width:100%;height:100%;font:700 1.6rem Georgia,serif;color:var(--accent)}
+.splash .nopic{font-size:8rem}
+@media (min-width:1000px){
+.wheel{width:min(1400px,96vw);position:relative;left:50%;translate:-50% 0;grid-template-columns:1.8fr 1fr 220px;height:auto;min-height:min(820px,90vh)}
+.splash{height:min(780px,86vh)}
+}
+/* ---- Memory table: viewpoints as photos scattered on a desk ---- */
+.places{height:auto;display:block;overflow:visible;margin:48px 0;width:min(1300px,96vw);position:relative;left:50%;translate:-50% 0}
+.places>h2,.places>p{text-align:center}
+.places>p{color:#d1d5db;font-family:Inter,system-ui,sans-serif;text-transform:none}
+.table{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,44vw),1fr));gap:8px;padding:40px 24px;border-radius:24px;list-style:none;margin:0;background:radial-gradient(circle at 50% 0,#ffd89b33,transparent 60%),repeating-linear-gradient(92deg,#3b2a1c 0 38px,#443021 38px 41px,#38271a 41px 90px);box-shadow:inset 0 0 80px #000c}
+.photo{position:relative;translate:var(--x) var(--y);opacity:0;transform:translateY(-140px) scale(1.35) rotate(calc(var(--r) * 4));transition:opacity .5s,transform .9s cubic-bezier(.2,.9,.3,1.15)}
+.photo.landed{opacity:1;transform:rotate(var(--r))}
+.photo:hover,.photo:focus-within{z-index:3}
+.photo button{display:block;width:100%;padding:10px 10px 6px;background:#fdf8ec;border:0;border-radius:3px;box-shadow:0 10px 24px #000a;cursor:pointer;color:#3b2a1c;transition:transform .3s,box-shadow .3s}
+.photo button:hover,.photo button:focus-visible{transform:translateY(-10px) rotate(calc(var(--r) * -1)) scale(1.08);box-shadow:0 24px 40px #000c}
+.photo::before{content:"";position:absolute;top:-10px;left:36%;width:28%;height:22px;background:#f5e3b3aa;rotate:calc(var(--r) * -2);z-index:2}
+.photo img,.photo .nopic,.album img,.album .nopic{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0;background:linear-gradient(160deg,#27346b,#0b1026);color:#f5e3b3}
+.hand{font-family:"Segoe Print","Bradley Hand",cursive;text-transform:none}
+.photo .hand{display:block;margin-top:8px;font-size:.85rem;line-height:1.35;min-height:2.7em}
+.album{width:min(900px,94vw);max-height:92vh;padding:16px 16px 20px;border:0;border-radius:6px;background:#fdf8ec;color:#3b2a1c;overflow-y:auto;scrollbar-width:none}
+.album[open]{animation:pick .45s cubic-bezier(.2,.9,.3,1.1)}
+.album::backdrop{background:#05060fd9;backdrop-filter:blur(4px)}
+.album h3{margin:12px 0 2px;font-size:1.6rem}
+.album p{text-transform:none;line-height:1.6;margin:8px 0;font-family:Inter,system-ui,sans-serif}
+.album p.hand{font-size:1.15rem;font-family:"Segoe Print","Bradley Hand",cursive}
+.album nav{position:static;display:flex;justify-content:space-between;gap:8px;background:none;border:0;padding:8px 0 0;overflow:visible}
+.album nav button{padding:8px 16px;border-radius:20px;border:1px solid #3b2a1c;background:none;color:#3b2a1c;cursor:pointer}
+@keyframes pick{from{opacity:0;transform:scale(.6) rotate(-6deg)}}
+@media (max-width:600px){.table{grid-template-columns:1fr 1fr;padding:24px 10px;gap:4px}.photo button{padding:6px 6px 4px}.photo .hand{font-size:.68rem}}
+@media (prefers-reduced-motion:reduce){.photo{opacity:1;transform:rotate(var(--r));transition:none}.album[open]{animation:none}}
+.page .album h3{color:#3b2a1c}
+
+/* Roomier memory table. */
+.places{width:96vw;max-width:1700px}
+.table{gap:56px 40px;padding:90px 64px;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr))}
+@media (max-width:600px){.table{grid-template-columns:1fr 1fr;gap:30px 14px;padding:44px 18px}}

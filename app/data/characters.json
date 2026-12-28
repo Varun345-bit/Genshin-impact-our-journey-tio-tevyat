@@ -7,8 +7,16 @@
   "title": "Clinky-Clank Gadgets-A-Gogo",
   "description": "A genius mechanic and inventor from Nod-Krai who loves interesting machines and sweet treats.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Aino.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aino.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Aino.png",
+   "https://enka.network/ui/UI_AvatarIcon_Aino.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/09/4e58c851d6c947865026faa168db83bd_3944254802105067377.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Aino.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Aino.png"
+  ]
  },
  {
   "name": "Albedo",
@@ -18,8 +26,17 @@
   "title": "Kreideprinz",
   "description": "A genius known as the Kreideprinz, he is the Chief Alchemist and Captain of the Investigation Team of the Knights of Favonius.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Albedo.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Albedo.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Albedo.png",
+   "https://enka.network/ui/UI_AvatarIcon_Albedo.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Albedo_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Albedo.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Albedo.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/f95b03a7d7370aa4f5de3ac9a5f161bc_9195254471817551468.png"
+  ]
  },
  {
   "name": "Alhaitham",
@@ -29,8 +46,17 @@
   "title": "Admonishing Instruction",
   "description": "The current scribe of the Sumeru Akademiya, a man endowed with extraordinary intelligence and talent. He lives free — free from the searching eyes of ordinary people, anyway.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Alhatham.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alhatham.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alhatham.png",
+   "https://enka.network/ui/UI_AvatarIcon_Alhatham.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/25249dd20b86c775fb35bdbbd805d9ec_8879881358376735994.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alhatham.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Alhatham.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/01/09/1f3bc8199884ff93a04e713809e4aef3_3593570822868469375.png"
+  ]
  },
  {
   "name": "Alyosha",
@@ -40,8 +66,16 @@
   "title": "Swift-Striding Hound",
   "description": "A \"professional hunter\" and master of the Snezhnayan snowfields. A fierce, distinct \"idealism\" burns beneath his calm demeanor.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Alyosha.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alyosha.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Alyosha.png",
+   "https://enka.network/ui/UI_AvatarIcon_Alyosha.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/b866d5fd9adbd2f66874e54208db1107_7133689933484329253.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Alyosha.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Alyosha.png"
+  ]
  },
  {
   "name": "Amber",
@@ -51,8 +85,17 @@
   "title": "Gliding Champion",
   "description": "Always energetic and full of life, Amber's the best — albeit only — Outrider of the Knights of Favonius.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ambor.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ambor.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ambor.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ambor.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Amber_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ambor.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ambor.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/6f0ef40157e95b0d59455c12f4d3f270_6966278935690800707.png"
+  ]
  },
  {
   "name": "Anastasya",
@@ -62,8 +105,16 @@
   "title": "Frostcrown Revival",
   "description": "The Tsaritsa, sovereign of all Snezhnaya and the Cryo Archon whom the Fatui serve — she who has sworn to defy the Heavenly Principles.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Anastasya.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Anastasya.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Anastasya.png",
+   "https://enka.network/ui/UI_AvatarIcon_Anastasya.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/06/59ecadfb0b385845f10b4be2546b98a2_2874657880257844904.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Anastasya.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Anastasya.png"
+  ]
  },
  {
   "name": "Arataki Itto",
@@ -73,8 +124,17 @@
   "title": "Hanamizaka Heroics",
   "description": "The first and greatest head of the Arataki Gang, famed throughout Inazuma City's Hanamizaka... Wait, what? You've never heard of them? Are you trying to be funny here?",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Itto.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Itto.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Itto.png",
+   "https://enka.network/ui/UI_AvatarIcon_Itto.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Arataki Itto_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Itto.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Itto.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20211203/2021120311564937286.png"
+  ]
  },
  {
   "name": "Arlecchino",
@@ -84,8 +144,17 @@
   "title": "Dire Balemoon",
   "description": "\"The Knave,\" Fourth of the Fatui Harbingers. A poised, ruthless diplomat. To the children in the House of the Hearth, she is their feared yet dependable \"Father.\"",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Arlecchino.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Arlecchino.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Arlecchino.png",
+   "https://enka.network/ui/UI_AvatarIcon_Arlecchino.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/04/22/35428890/672e65470bfd14b664596c2a7f7eaaf8_7046130387894981792.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Arlecchino.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Arlecchino.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/123167/cc9c3a4b128dd04cab9f1e64835ddf76_637149728334091513.png"
+  ]
  },
  {
   "name": "Baizhu",
@@ -95,8 +164,17 @@
   "title": "Beyond Mortality",
   "description": "The owner of Bubu Pharmacy, who is rarely seen without the white snake named Changsheng. His medicinal knowledge is encyclopedic, and his personal intrigues subtle.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Baizhuer.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Baizhuer.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Baizhuer.png",
+   "https://enka.network/ui/UI_AvatarIcon_Baizhuer.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/05599650d7f42e1c4adde373de6b297d_8001303176243726128.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Baizhuer.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Baizhuer.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/03/27/7e0096b8907484d2c530a57a0d0bda80_6830097800800736702.png"
+  ]
  },
  {
   "name": "Barbara",
@@ -106,8 +184,17 @@
   "title": "Shining Idol",
   "description": "Every citizen of Mondstadt adores Barbara. She learned the word \"idol\" from a magazine.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Barbara.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Barbara.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Barbara.png",
+   "https://enka.network/ui/UI_AvatarIcon_Barbara.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Barbara_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Barbara.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Barbara.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/6c009f0631eb71e697c2da76b608a51e_679009763713991286.png"
+  ]
  },
  {
   "name": "Beidou",
@@ -117,8 +204,17 @@
   "title": "Uncrowned Lord of the Ocean",
   "description": "Captain of her crew, The Crux. She's quite an unbound and forthright woman.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Beidou.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Beidou.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Beidou.png",
+   "https://enka.network/ui/UI_AvatarIcon_Beidou.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Beidou_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Beidou.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Beidou.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/01d9b164e0de2611c84ccdec5b84ced8_6933755020052845255.png"
+  ]
  },
  {
   "name": "Bennett",
@@ -128,8 +224,17 @@
   "title": "Trial by Fire",
   "description": "A good-natured adventurer from Mondstadt who's unfortunately extremely unlucky.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Bennett.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Bennett.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Bennett.png",
+   "https://enka.network/ui/UI_AvatarIcon_Bennett.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Bennett_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Bennett.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Bennett.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20200312/2020031220001589124.png"
+  ]
  },
  {
   "name": "Candace",
@@ -139,8 +244,17 @@
   "title": "Golden Vow",
   "description": "A descendant of King Deshret with an amber left eye. The defender of Aaru Village.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Candace.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Candace.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Candace.png",
+   "https://enka.network/ui/UI_AvatarIcon_Candace.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/2f43da4ece9eabfbde6ec2fcc81b3bff_6412967003441390014.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Candace.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Candace.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/09/22/d0226e61c64dbd14f3041775ceebb59a_2656769579196461401.png"
+  ]
  },
  {
   "name": "Charlotte",
@@ -150,8 +264,17 @@
   "title": "Lens of Verity",
   "description": "Indefatigable reporter of The Steambird, constantly on the hunt for the \"truth.\"",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Charlotte.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Charlotte.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Charlotte.png",
+   "https://enka.network/ui/UI_AvatarIcon_Charlotte.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/7bbbff3f35661a93b5091b1f17fae6c0_6927814687713967999.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Charlotte.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Charlotte.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/113448/f4c603b5b2e3dbb901922ad592d00abb_5941873373722590118.png"
+  ]
  },
  {
   "name": "Chasca",
@@ -161,8 +284,16 @@
   "title": "Skyborne Arbiter",
   "description": "The Peacemaker of the Tlalocan, the ender of all disputes.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Chasca.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chasca.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chasca.png",
+   "https://enka.network/ui/UI_AvatarIcon_Chasca.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chasca.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/abe1192cc7aad45f6b273478dd5fa88a_4799372826012752249.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chasca.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Chasca.png"
+  ]
  },
  {
   "name": "Chevreuse",
@@ -172,8 +303,17 @@
   "title": "Executor of Justice",
   "description": "The captain of the Special Security and Surveillance Patrol, who wears justice as an ever-present seal upon her heart. Her musket shall only ever point at the guilty.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Chevreuse.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chevreuse.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chevreuse.png",
+   "https://enka.network/ui/UI_AvatarIcon_Chevreuse.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/09/35428890/a846729f31f16a987a8696466ebabcc0_6857330048220230431.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chevreuse.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Chevreuse.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/113800/88545e86d7e4c748c1590e86721a6867_2441793563748391899.png"
+  ]
  },
  {
   "name": "Chiori",
@@ -183,8 +323,17 @@
   "title": "The Thundering Seamstress",
   "description": "The owner of Chioriya Boutique. A tailor renowned throughout Fontaine.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Chiori.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chiori.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chiori.png",
+   "https://enka.network/ui/UI_AvatarIcon_Chiori.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/11/35428890/5470f90694af13476e49be7b8346e2b1_5366587928381003654.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chiori.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Chiori.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/122720/3bc6e3dcbc632fa1e792dc682b7df781_8779470100131570406.png"
+  ]
  },
  {
   "name": "Chongyun",
@@ -194,8 +343,17 @@
   "title": "Frozen Ardor",
   "description": "A young exorcist from a family of exorcists. He does everything he can to suppress his abundance of yang energy.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Chongyun.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chongyun.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Chongyun.png",
+   "https://enka.network/ui/UI_AvatarIcon_Chongyun.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Chongyun_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Chongyun.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Chongyun.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/d0accc6031019427d20d2f009169d7cd_1874773208585953392.png"
+  ]
  },
  {
   "name": "Citlali",
@@ -205,8 +363,16 @@
   "title": "Obsidian Opalstar",
   "description": "The great shaman from the Masters of the Night-Wind, the universally-revered Granny Itztli.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Citlali.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Citlali.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Citlali.png",
+   "https://enka.network/ui/UI_AvatarIcon_Citlali.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/27/c4ab2530bb8bbe3c0e811684f97ec124_6688582217610741079.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Citlali.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Citlali.png"
+  ]
  },
  {
   "name": "Clorinde",
@@ -216,8 +382,17 @@
   "title": "Candlebearer, Shadowhunter",
   "description": "An undefeated Champion Duelist. Sword in hand, she defends justice in the Court of Fontaine.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Clorinde.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Clorinde.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Clorinde.png",
+   "https://enka.network/ui/UI_AvatarIcon_Clorinde.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/770a66030815971c697ab81bc5436329_1296341861352728851.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Clorinde.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Clorinde.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/123842/2578e615ea87f7d43cec797000614f69_5180085721299058794.png"
+  ]
  },
  {
   "name": "Collei",
@@ -227,8 +402,17 @@
   "title": "Sprout of Rebirth",
   "description": "A trainee ranger active in Avidya Forest. Behind her enthusiastic words and actions hides a slightly introverted personality.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Collei.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Collei.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Collei.png",
+   "https://enka.network/ui/UI_AvatarIcon_Collei.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/24/194600931/37a18b6b6865c59063003a9380f08225_7758071773430345954.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Collei.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Collei.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/08/23/2c752da0a5921583011a4ec36f83703c_2223942731920819478.png"
+  ]
  },
  {
   "name": "Columbina",
@@ -238,8 +422,16 @@
   "title": "Welkin Moon's Homecoming",
   "description": "The Moon Maiden born in Nod-Krai, and also the welkin moon returning home.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Columbina.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Columbina.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Columbina.png",
+   "https://enka.network/ui/UI_AvatarIcon_Columbina.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/13/80fa97679c8d1828fdd96c6aa9638632_4327573591148809640.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Columbina.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Columbina.png"
+  ]
  },
  {
   "name": "Cyno",
@@ -249,8 +441,17 @@
   "title": "Judicator of Secrets",
   "description": "The General Mahamatra in charge of supervising the researchers of the Akademiya. It is said that when he gets down to work, the General Mahamatra is even more efficient than the \"Great Vayuvyastra\" made by the Kshahrewar.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Cyno.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Cyno.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Cyno.png",
+   "https://enka.network/ui/UI_AvatarIcon_Cyno.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/28/77454259/e09e2bda5e022611fad0dea1bb6518bb_6757667565719577204.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Cyno.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Cyno.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/09/20/c4f05fb0c04afac045171c27c7d03cdc_3872571629427575985.png"
+  ]
  },
  {
   "name": "Dahlia",
@@ -260,8 +461,16 @@
   "title": "Ode and Oblation",
   "description": "Deacon of the Church of Favonius and the Anemo Archon's representative in the church.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Dahlia.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dahlia.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dahlia.png",
+   "https://enka.network/ui/UI_AvatarIcon_Dahlia.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/06/16/255dedc5048565aec2c5af510c6f74a5_7726536808309970424.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dahlia.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Dahlia.png"
+  ]
  },
  {
   "name": "Danica",
@@ -271,8 +480,16 @@
   "title": "Winter Palace's Attendant Shadow",
   "description": "The Head Maid of Zapolyarny Palace, exacting in her duties and formidable in combat.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Danica.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Danica.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Danica.png",
+   "https://enka.network/ui/UI_AvatarIcon_Danica.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/12/09/ce78a684ef724590c3f773297182f123_7618918717149949644.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Danica.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Danica.png"
+  ]
  },
  {
   "name": "Dehya",
@@ -282,8 +499,17 @@
   "title": "Flame-Mane",
   "description": "A member of the Eremites, a mercenary organization that roams the sands of Sumeru. Valiant and powerful, she enjoys great fame amongst her fellow Eremites.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Dehya.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dehya.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dehya.png",
+   "https://enka.network/ui/UI_AvatarIcon_Dehya.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/02/24/35428890/65b22311e1e38ffa45a4928d4005ecee_7076295870986871517.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dehya.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Dehya.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/02/13/28d4e40c6f27105a444d7477229f8ced_231237967790442426.png"
+  ]
  },
  {
   "name": "Diluc",
@@ -293,8 +519,17 @@
   "title": "Dark Side of Dawn",
   "description": "The tycoon of a winery empire in Mondstadt, unmatched in every possible way.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Diluc.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diluc.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diluc.png",
+   "https://enka.network/ui/UI_AvatarIcon_Diluc.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Diluc_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diluc.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Diluc.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/f5ae62eff2cf426e98626c882dd0cf0d_3240767163310397909.png"
+  ]
  },
  {
   "name": "Diona",
@@ -304,8 +539,17 @@
   "title": "Kätzlein Cocktail",
   "description": "A young lady who has inherited trace amounts of non-human blood. She is the incredibly popular bartender of the Cat's Tail tavern.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Diona.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diona.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Diona.png",
+   "https://enka.network/ui/UI_AvatarIcon_Diona.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Diona_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Diona.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Diona.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/fb11c57bf9789d760d70d35ce634ebe1_7535039246777100657.png"
+  ]
  },
  {
   "name": "Dori",
@@ -315,8 +559,17 @@
   "title": "Treasure of Dream Garden",
   "description": "An elusive merchant who has a fondness for glittering Mora.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Dori.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dori.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Dori.png",
+   "https://enka.network/ui/UI_AvatarIcon_Dori.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/09/08/35428890/6539bea71efd0f839db897cfc4094362_3469125131800075941.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Dori.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Dori.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/08/30/9b5c8d26504c19154056175bbb7e287a_5787324797772373669.png"
+  ]
  },
  {
   "name": "Durin",
@@ -326,8 +579,16 @@
   "title": "\"The Undying Fire\"",
   "description": "A dragon born from M's pen, who came to alight in the human world. His \"story\" continues to unfold.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Durin.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Durin.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Durin.png",
+   "https://enka.network/ui/UI_AvatarIcon_Durin.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/11/28/e3e2b8fcbff2f2f3cdcec6bbf04efa84_3327367670955368711.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Durin.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Durin.png"
+  ]
  },
  {
   "name": "Emilie",
@@ -337,8 +598,17 @@
   "title": "A Thousand Scents Traced",
   "description": "A Fontainian perfumer, one who bottles secrets.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Emilie.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Emilie.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Emilie.png",
+   "https://enka.network/ui/UI_AvatarIcon_Emilie.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/07/31/87ad30965e0c1b45364fdccc51b3429d_6108610286145583716.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Emilie.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Emilie.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/124961/fb657c32a71d5b2aa6ae71a11e28e2a9_2770952801034163422.png"
+  ]
  },
  {
   "name": "Escoffier",
@@ -348,8 +618,16 @@
   "title": "Tasteful Excellence",
   "description": "The ex-head chef of Hotel Debord, renowned throughout Fontaine as the Patissiere Supreme and vanguard of precision gastronomy. Has incomparably strict standards when it comes to cooking.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Escoffier.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Escoffier.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Escoffier.png",
+   "https://enka.network/ui/UI_AvatarIcon_Escoffier.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ddbc128157d69479f61747f0918f9e72_2470321636402108639.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Escoffier.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Escoffier.png"
+  ]
  },
  {
   "name": "Eula",
@@ -359,8 +637,17 @@
   "title": "Dance of the Shimmering Wave",
   "description": "The Spindrift Knight, a scion of the old aristocracy, and the Captain of the Knights of Favonius Reconnaissance Company. The reason for which a descendant of the ancient nobles might join the Knights remains a great mystery in Mondstadt to this very day.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Eula.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Eula.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Eula.png",
+   "https://enka.network/ui/UI_AvatarIcon_Eula.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Eula_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Eula.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Eula.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/4c4b8babc68ffedce9bd5766b60e1ae5_8042598886702510210.png"
+  ]
  },
  {
   "name": "Faruzan",
@@ -370,8 +657,17 @@
   "title": "Enigmatic Machinist",
   "description": "A researcher from \"one hundred years ago.\" She enjoys self-identifying as everyone's senior, and has significant knowledge of ancient scripts and machines of all kinds.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Faruzan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Faruzan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Faruzan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Faruzan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/38c12ab46678a4008f83a0e46c900ef5_528211919348170763.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Faruzan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Faruzan.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/12/03/820230e5076f0cba1837d7bca81d8483_183851182002256600.png"
+  ]
  },
  {
   "name": "Fischl",
@@ -381,8 +677,17 @@
   "title": "Prinzessin der Verurteilung!",
   "description": "A mysterious girl who calls herself \"Prinzessin der Verurteilung\" and travels with a night raven named Oz.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Fischl.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Fischl.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Fischl.png",
+   "https://enka.network/ui/UI_AvatarIcon_Fischl.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Fischl_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Fischl.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Fischl.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/96297a7f2679bf0dce4fb9d11120b882_6701280931940281887.png"
+  ]
  },
  {
   "name": "Flins",
@@ -392,8 +697,16 @@
   "title": "Shadowy Lights, Stranger Wights",
   "description": "A Lightkeeper of Nod-Krai, guardian of a lighthouse and graveyard on a northern isle. An enigmatic gentleman, cultured and courtly.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Flins.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Flins.png",
+   "https://enka.network/ui/UI_AvatarIcon_Flins.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2025/09/29/35428890/f6feccecc61d2bf772461f057dfb41cd_5944664216414192017.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Flins.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png"
+  ]
  },
  {
   "name": "Freminet",
@@ -403,8 +716,17 @@
   "title": "Yearning for Unseen Depths",
   "description": "A reserved young man who is well-versed in diving. Beneath his distant, icy demeanor lies a pure heart bereft of all flaws.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Freminet.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Freminet.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Freminet.png",
+   "https://enka.network/ui/UI_AvatarIcon_Freminet.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/03/35428890/8e44111a378f4e5379b8e7444e8c2daa_4713775899437074849.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Freminet.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Freminet.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/08/11/124e201e2f47a554b1e443712e389e87_1529602589254806893.png"
+  ]
  },
  {
   "name": "Furina",
@@ -414,8 +736,17 @@
   "title": "Endless Solo of Solitude",
   "description": "The absolute focus of the stage of judgment, until the final applause sounds.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Furina.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Furina.png",
+   "https://enka.network/ui/UI_AvatarIcon_Furina.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/11/06/35428890/263e5ea0784d182b393f67a7e24146a5_2961704185113948066.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Furina.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/113447/e8d153da1a2dca7a07fd76397cd60612_2043628622447437530.png"
+  ]
  },
  {
   "name": "Gaming",
@@ -425,8 +756,17 @@
   "title": "Leonine Vanguard",
   "description": "Guard of the Sword and Strongbox Secure Transport Agency, and the head of the \"Mighty Mythical Beasts\" Wushou troupe.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Gaming.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gaming.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gaming.png",
+   "https://enka.network/ui/UI_AvatarIcon_Gaming.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/b041ad23a9d6245efac952a9379c5114_8939761424130236195.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gaming.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Gaming.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/119403/c649538cd00d8802daf3051a4f7d8cc3_7678226519918318299.png"
+  ]
  },
  {
   "name": "Ganyu",
@@ -436,8 +776,17 @@
   "title": "Plenilune Gaze",
   "description": "The secretary at Yuehai Pavilion. The blood of the qilin, an illuminated beast, flows within her veins.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ganyu.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ganyu.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ganyu.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ganyu.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/03/12/35428890/797ded201635d241d358c307e9e7417f_464481961971717418.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ganyu.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ganyu.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/1ae0d0aaad9ee9b55652ea7ec67f0465_3602224572622981451.png"
+  ]
  },
  {
   "name": "Gorou",
@@ -447,8 +796,17 @@
   "title": "Canine Warrior",
   "description": "The great general of Watatsumi Island's forces. He is deeply trusted by his subordinates.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Gorou.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gorou.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Gorou.png",
+   "https://enka.network/ui/UI_AvatarIcon_Gorou.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Gorou_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Gorou.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Gorou.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/33b7b5d2536416116765a3f55e47f51a_54142758600124938.png"
+  ]
  },
  {
   "name": "Hu Tao",
@@ -458,8 +816,17 @@
   "title": "Fragrance in Thaw",
   "description": "The 77th Director of the Wangsheng Funeral Parlor. She took over the business at a rather young age.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Hutao.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Hutao.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Hutao.png",
+   "https://enka.network/ui/UI_AvatarIcon_Hutao.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Hu Tao_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Hutao.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Hutao.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/300df2aed5060579f08d7db601d8710d_7586213496059203812.png"
+  ]
  },
  {
   "name": "Iansan",
@@ -469,8 +836,16 @@
   "title": "Tempered in Molten Stone",
   "description": "Head coach of the fitness club at the Collective of Plenty, and a renowned Natlanese nutritionist.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Iansan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Iansan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Iansan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Iansan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/dd9a200a86b792fb1b73ef1ee7de0911_2097378734184941134.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Iansan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Iansan.png"
+  ]
  },
  {
   "name": "Ifa",
@@ -480,8 +855,16 @@
   "title": "In the Wake of Wandering Winds",
   "description": "A vet from the Flower-Feather Clan who cherishes the life he leads alongside all manner of living things — people, animals, you name it.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ifa.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ifa.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ifa.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ifa.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/04/30/ce693d1e36aef5936b2d2db006605fc4_9036718103340803450.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ifa.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ifa.png"
+  ]
  },
  {
   "name": "Illuga",
@@ -491,8 +874,16 @@
   "title": "Nightmare's Burning Heart",
   "description": "Member of the investigation squad, the Nightmare Orioles. The youngest squad leader among the Lightkeepers.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Illuga.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Illuga.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Illuga.png",
+   "https://enka.network/ui/UI_AvatarIcon_Illuga.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/01/29/d585407867aa47b4d925613cea9f00c2_5864597966579326880.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Illuga.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Illuga.png"
+  ]
  },
  {
   "name": "Ineffa",
@@ -502,8 +893,16 @@
   "title": "Boom Boom Thunderwave",
   "description": "A multifunctional robot containing integrated mechanical components from various nations. The Source Core in her chest has endured the passage of countless years.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ineffa.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ineffa.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ineffa.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ineffa.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/07/28/7c221918444852e9a3c2ad609ccacea2_8687518447126752117.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ineffa.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ineffa.png"
+  ]
  },
  {
   "name": "Jahoda",
@@ -513,8 +912,16 @@
   "title": "Windthreading Shadow",
   "description": "The Curatorium of Secrets' extremely reliable, do-it-all super employee (or so she claims).",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Jahoda.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Jahoda.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Jahoda.png",
+   "https://enka.network/ui/UI_AvatarIcon_Jahoda.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Jahoda.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/12/01/19708bac6eba4779a70908bf0bee70b1_1653339605275422455.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Jahoda.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Jahoda.png"
+  ]
  },
  {
   "name": "Jean",
@@ -524,8 +931,17 @@
   "title": "Dandelion Knight",
   "description": "The righteous and rigorous Dandelion Knight, and Acting Grand Master of Mondstadt's Knights of Favonius.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Qin.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qin.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qin.png",
+   "https://enka.network/ui/UI_AvatarIcon_Qin.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qin.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Jean_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qin.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Qin.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/b51565c6f1298e534e90b6e63332e9c1_4240077663550682265.png"
+  ]
  },
  {
   "name": "Kachina",
@@ -535,8 +951,17 @@
   "title": "Mottled Gold Yet Unsmelted",
   "description": "A young warrior of the Nanatzcayan, given the Ancient Name of \"Uthabiti.\" Kind-hearted and insatiably persistent, she grows stronger and more capable with each setback she faces.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kachina.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kachina.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kachina.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kachina.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/23/26925adb1092d29c8afdf46d92fad8bd_343637410022641529.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kachina.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kachina.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/125395/16e50c02258c1f884935108cff029bc7_3477147837847852587.png"
+  ]
  },
  {
   "name": "Kaedehara Kazuha",
@@ -546,8 +971,17 @@
   "title": "Scarlet Leaves Pursue Wild Waves",
   "description": "A wandering samurai from Inazuma who is currently with Liyue's Crux Fleet. A gentle and carefree soul whose heart hides a great many burdens from the past.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kazuha.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kazuha.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kazuha.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kazuha.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaedehara Kazuha_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kazuha.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kazuha.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/44e2d916d9c13bca863d56423004fd98_6715584262683208581.png"
+  ]
  },
  {
   "name": "Kaeya",
@@ -557,8 +991,17 @@
   "title": "Frostwind Swordsman",
   "description": "An accomplished swordsman and a strategic thinker in the Knights of Favonius, rumored to hail from beyond Mondstadt.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaeya.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaeya.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaeya.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kaeya.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kaeya_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaeya.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kaeya.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/cbce61ef1ee5586c4e77b2070348685f_2003673786618101140.png"
+  ]
  },
  {
   "name": "Kamisato Ayaka",
@@ -568,8 +1011,17 @@
   "title": "Frostflake Heron",
   "description": "Daughter of the Yashiro Commission's Kamisato Clan. Dignified and elegant, as well as wise and strong.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayaka.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayaka.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayaka.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ayaka.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayaka_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayaka.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ayaka.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20210715/2021071516533380974.png"
+  ]
  },
  {
   "name": "Kamisato Ayato",
@@ -579,8 +1031,17 @@
   "title": "Pillar of Fortitude",
   "description": "The young but highly accomplished head of the Yashiro Commission's Kamisato Clan. Cultured and polite, he is a man of many ways and means.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayato.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayato.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ayato.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ayato.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kamisato Ayato_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ayato.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ayato.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/037d6fa79d3066c5bc8711187ad2f673_8716208043389620011.png"
+  ]
  },
  {
   "name": "Kaveh",
@@ -590,8 +1051,17 @@
   "title": "Empyrean Reflection",
   "description": "A renowned architect from Sumeru who perhaps cares a bit too much about too many things. He is an aesthete troubled by reality.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaveh.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaveh.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kaveh.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kaveh.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/02/35428890/2270aba02b92034d7d76b4426be8f53b_7062168821433378650.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kaveh.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kaveh.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/03/27/4f486ee9943936bb8d8a8ebc9c9df9b2_800333136869382089.png"
+  ]
  },
  {
   "name": "Keqing",
@@ -601,8 +1071,17 @@
   "title": "Driving Thunder",
   "description": "The Yuheng of the Liyue Qixing. Keqing has much to say about Rex Lapis's unilateral approach to policymaking in Liyue — but in truth, gods admire skeptics such as her quite a lot.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Keqing.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Keqing.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Keqing.png",
+   "https://enka.network/ui/UI_AvatarIcon_Keqing.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Keqing_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Keqing.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Keqing.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/d063646e97392638e07da24ce6b8c3cb_3663735388079282123.png"
+  ]
  },
  {
   "name": "Kinich",
@@ -612,8 +1091,17 @@
   "title": "Turnfire Hunt",
   "description": "A Huitztlan Saurian Hunter skilled at counting costs.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kinich.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kinich.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kinich.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kinich.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/12/0099e74b4d0c919f6feab4bade3ab748_5795733017114624391.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kinich.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kinich.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/125716/e0cfc13a904c1fc542924ae1e4d61da5_7486504169372511290.png"
+  ]
  },
  {
   "name": "Kirara",
@@ -623,8 +1111,17 @@
   "title": "Cat Upon the Eaves",
   "description": "A courier for Komaniya Express, a delivery company in Inazuma. A nekomata who loves her job and human society.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Momoka.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Momoka.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Momoka.png",
+   "https://enka.network/ui/UI_AvatarIcon_Momoka.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/05/23/35428890/d1699810632f8c3bc8c1e8c8beb8250f_3141235252861584883.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Momoka.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Momoka.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/05/17/58ed3bce339f53a535cec2e64898fb77_6359020412357438909.png"
+  ]
  },
  {
   "name": "Klee",
@@ -634,8 +1131,17 @@
   "title": "Fleeing Sunlight",
   "description": "An explosives expert and a regular at the Knights of Favonius's confinement room. Also known as Fleeing Sunlight.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Klee.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Klee.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Klee.png",
+   "https://enka.network/ui/UI_AvatarIcon_Klee.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Klee_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Klee.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Klee.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/16cff1c00f651f98427fc3fbab7fc855_1896139197098586359.png"
+  ]
  },
  {
   "name": "Kujou Sara",
@@ -645,8 +1151,17 @@
   "title": "Crowfeather Kaburaya",
   "description": "A general of the Tenryou Commission. Bold, decisive, and skilled in battle.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Sara.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sara.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sara.png",
+   "https://enka.network/ui/UI_AvatarIcon_Sara.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kujou Sara_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sara.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Sara.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/f05d8a7e32075403340d0d2ea8e590ff_6962820971885112376.png"
+  ]
  },
  {
   "name": "Kuki Shinobu",
@@ -656,8 +1171,17 @@
   "title": "Mender of Tribulations",
   "description": "The capable and reliable Arataki Gang deputy leader. Please note: capable and reliable are not appellations for the \"Arataki Gang,\" but for their deputy leader in specific.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Shinobu.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shinobu.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shinobu.png",
+   "https://enka.network/ui/UI_AvatarIcon_Shinobu.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Kuki Shinobu_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shinobu.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Shinobu.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/ef220a612a40dc5d4d7c9136345f4967_781122695746863474.png"
+  ]
  },
  {
   "name": "Lan Yan",
@@ -667,8 +1191,16 @@
   "title": "Spring Woven From Jade",
   "description": "A rattan weaver from Chenyu Vale. Clear-minded and well-tempered, she is as lively as a mountain spring.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Lanyan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lanyan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lanyan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Lanyan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/01/17/02a299cec38b4ef4f21952c37a624258_5744396397316809821.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lanyan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Lanyan.png"
+  ]
  },
  {
   "name": "Lauma",
@@ -678,8 +1210,16 @@
   "title": "Evermoon's Sacrament Song",
   "description": "A Maiden blessed by moonlight and the grove alike, hope born to the Frostmoon Scions.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Lauma.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lauma.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lauma.png",
+   "https://enka.network/ui/UI_AvatarIcon_Lauma.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/09/08/b06e9ff48d57de4856f1a05b1199aae1_8565150401481594895.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lauma.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Lauma.png"
+  ]
  },
  {
   "name": "Layla",
@@ -689,8 +1229,17 @@
   "title": "Fantastical Evening Star",
   "description": "A Rtawahist student who specializes in Theoretical Astrology. Heavily prone to somnambulism and locked in a grinding war with sleep deprivation, the problem of restful slumber is a most troubling one to her.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Layla.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Layla.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Layla.png",
+   "https://enka.network/ui/UI_AvatarIcon_Layla.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/11/15/35428890/48a495acadaf37f12d0a7f653d85bd83_7085430198590697354.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Layla.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Layla.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/11/07/4322a175c30a3480092513ad73a8509a_7999456628883691964.png"
+  ]
  },
  {
   "name": "Linnea",
@@ -700,8 +1249,16 @@
   "title": "Augur of Wonders",
   "description": "Naturalist and Advisor to the Nod-Krai Branch of the Adventurers' Guild.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Linnea.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linnea.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linnea.png",
+   "https://enka.network/ui/UI_AvatarIcon_Linnea.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/04/03/b73622caa3750012312c72437295ace3_6973976776946504804.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linnea.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Linnea.png"
+  ]
  },
  {
   "name": "Lisa",
@@ -711,8 +1268,17 @@
   "title": "Witch of Purple Rose",
   "description": "The languid but knowledgeable Librarian of the Knights of Favonius, deemed by Sumeru Akademiya to be their most distinguished graduate in the past two centuries.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Lisa.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lisa.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lisa.png",
+   "https://enka.network/ui/UI_AvatarIcon_Lisa.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Lisa_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lisa.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Lisa.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/43922f5162840c215638affedad0459a_3369229991804918602.png"
+  ]
  },
  {
   "name": "Lohen",
@@ -722,8 +1288,16 @@
   "title": "Sharpened Arrowhead",
   "description": "Vice Captain of the Knights of Favonius Ranged Company, a knight known for his unorthodox approach and fondness for unconventional tactics.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Lohen.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lohen.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Lohen.png",
+   "https://enka.network/ui/UI_AvatarIcon_Lohen.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/05/7fced903c930ab16fd333755c1aef7e9_9169127423158726160.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Lohen.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Lohen.png"
+  ]
  },
  {
   "name": "Lynette",
@@ -733,8 +1307,17 @@
   "title": "Elegance in the Shadows",
   "description": "A magic assistant of few words, her emotions are as inscrutable as any cat's.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Linette.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linette.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Linette.png",
+   "https://enka.network/ui/UI_AvatarIcon_Linette.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linette.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/14/35428890/436e6f2b9b9006bfe511a98093259daf_7192025380861185061.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Linette.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Linette.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/08/11/631514b481df43070c5d0f06a5d07a61_7671721879045200831.png"
+  ]
  },
  {
   "name": "Lyney",
@@ -744,8 +1327,17 @@
   "title": "Spectacle of Phantasmagoria",
   "description": "A famed Fontainian magician who possesses great stage presence as well as gift of the gab. Audiences are enthralled by his exquisite skills, and they hang on to his every clever word.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Liney.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liney.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liney.png",
+   "https://enka.network/ui/UI_AvatarIcon_Liney.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/08/11/35428890/e343d4442cc3b8e243f0d528bb715f75_1232011243947476013.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liney.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Liney.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/08/10/aed7f3d44289e8f796c19fc4cd13ad9b_8749199347718802064.png"
+  ]
  },
  {
   "name": "Mavuika",
@@ -755,8 +1347,16 @@
   "title": "Night-Igniting Flame",
   "description": "The leader of Natlan who inherited the Ancient Name of \"Kiongozi.\" She made a vow to illuminate the future of the nation of war with the Sacred Flame.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mavuika.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mavuika.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mavuika.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mavuika.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/12/30/2f098b1f15854fd9dafc54998795a59e_864981592196815761.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mavuika.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mavuika.png"
+  ]
  },
  {
   "name": "Mika",
@@ -766,8 +1366,17 @@
   "title": "Coordinates of Clear Frost",
   "description": "A young knight born to an ordinary family. He serves as a Front-Line Surveyor in his Company. He is a low-key and cautious character.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mika.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mika.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mika.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mika.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/03/21/35428890/da13e3b1a2c6c0e5892b201cec735f9b_6392765476968311284.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mika.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mika.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/02/13/df329c62acad08953832134777166e57_8412092087979447029.png"
+  ]
  },
  {
   "name": "Mitya",
@@ -777,8 +1386,16 @@
   "title": "Rules Set at Naught",
   "description": "An exceptionally ingenious energy specialist and a master of the fine art of \"schedule-dodging.\"",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mitya.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mitya.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mitya.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mitya.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/02/2a47d99d2fa2eb30907e823a96c7d8c5_8356923139176660487.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mitya.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mitya.png"
+  ]
  },
  {
   "name": "Mona",
@@ -788,8 +1405,17 @@
   "title": "Astral Reflection",
   "description": "A mysterious young astrologer who proclaims herself to be \"Astrologist Mona Megistus,\" and who possesses abilities to match the title. Erudite, but prideful.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mona.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mona.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mona.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mona.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Mona_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mona.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mona.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/9e4203089ad086d328973adf3f6e8c7b_1731345046482271564.png"
+  ]
  },
  {
   "name": "Mualani",
@@ -799,8 +1425,17 @@
   "title": "Splish-Splash Wavechaser",
   "description": "A well-known guide in Natlan who owns a watersports shop, and expert in all forms of wave-chasing.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mualani.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mualani.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mualani.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mualani.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/08/26/f4c75caad42923eb91ee760aa2eb473a_7439123622315070718.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mualani.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mualani.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/125394/15252d1fb7f5cb3b5f6441f507abfefd_638784673605744288.png"
+  ]
  },
  {
   "name": "Nahida",
@@ -810,8 +1445,17 @@
   "title": "Physic of Purity",
   "description": "A caged bird secluded within the confines of the Sanctuary of Surasthana who can only see the world in her dreams.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Nahida.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nahida.png",
+   "https://enka.network/ui/UI_AvatarIcon_Nahida.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/29/35428890/f29490bddc56b4a6773b6c5003bbb853_9091170755650648414.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nahida.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Nahida.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/10/26/fe684624008db25ac4b44ea4704f9ba0_3756826627935711351.png"
+  ]
  },
  {
   "name": "Navia",
@@ -821,8 +1465,17 @@
   "title": "Helm of the Radiant Rose",
   "description": "The current President of Spina di Rosula, who is lovely, dutiful, and a great boss.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Navia.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Navia.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Navia.png",
+   "https://enka.network/ui/UI_AvatarIcon_Navia.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2023/12/18/35428890/3fc7580c01a9e622692402889706c4db_8301615651200775487.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Navia.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Navia.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/113799/c765b3ba5e3b25ce6e8afd3e758251a8_8182638561484390418.png"
+  ]
  },
  {
   "name": "Nefer",
@@ -832,8 +1485,16 @@
   "title": "Secret Beneath the Sands",
   "description": "The remarkably resourceful owner of the Curatorium of Secrets.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Nefer.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nefer.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nefer.png",
+   "https://enka.network/ui/UI_AvatarIcon_Nefer.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/10/21/7557acebcb72b4d9912bcb0e6c92306a_3655566527985254987.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nefer.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Nefer.png"
+  ]
  },
  {
   "name": "Neuvillette",
@@ -843,8 +1504,17 @@
   "title": "Ordainer of Inexorable Judgment",
   "description": "The Chief Justice of Fontaine, known as the Iudex, is renowned for his unassailable impartiality.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Neuvillette.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Neuvillette.png",
+   "https://enka.network/ui/UI_AvatarIcon_Neuvillette.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/09/26/35428890/0513aa7f482dbb4778545d02f94956fe_7540616405773975535.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Neuvillette.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/09/14/a542b56a05524520a116d57372fa6d3c_208786747272956585.png"
+  ]
  },
  {
   "name": "Nilou",
@@ -854,8 +1524,17 @@
   "title": "Dance of Lotuslight",
   "description": "The star of the Zubayr Theater. She is full of warmth and innocence, and her dances are lively and elegant.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Nilou.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nilou.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Nilou.png",
+   "https://enka.network/ui/UI_AvatarIcon_Nilou.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/10/10/35428890/586d726f9ebda3506c78beaaa41f13b6_5916447718992361520.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Nilou.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Nilou.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/09/28/d978cf1ce85e372971bdcf6add639e8f_3351442670589638152.png"
+  ]
  },
  {
   "name": "Ningguang",
@@ -865,8 +1544,17 @@
   "title": "Eclipsing Star",
   "description": "The Tianquan of the Liyue Qixing. Her wealth is unsurpassed in all of Teyvat.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Ningguang.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ningguang.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Ningguang.png",
+   "https://enka.network/ui/UI_AvatarIcon_Ningguang.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Ningguang_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Ningguang.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Ningguang.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/d35a0a1d13f821fd55a6951210c672ac_1444502949404659074.png"
+  ]
  },
  {
   "name": "Noelle",
@@ -876,8 +1564,17 @@
   "title": "Chivalric Blossom",
   "description": "A maid who faithfully serves the Knights of Favonius. She dreams of joining their ranks someday.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Noel.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Noel.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Noel.png",
+   "https://enka.network/ui/UI_AvatarIcon_Noel.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Noelle_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Noel.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Noel.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/c8a5da498d29faa1c8f2e2bfb60efbd5_4363852007421467828.png"
+  ]
  },
  {
   "name": "Odette",
@@ -887,8 +1584,16 @@
   "title": "Swirling Snow",
   "description": "A famed Snezhnayan ballerina who blossoms against the frozen landscape with a beauty as sharp as frost.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Odette.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Odette.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Odette.png",
+   "https://enka.network/ui/UI_AvatarIcon_Odette.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/08/07/963982ad49601f7de6a5ab1a364989f7_3689152522029267720.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Odette.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Odette.png"
+  ]
  },
  {
   "name": "Ororon",
@@ -898,8 +1603,16 @@
   "title": "Shadow of the Night-Wind",
   "description": "A young man from the Masters of the Night-Wind who instead lives in the wild alongside all manner of life.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Olorun.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Olorun.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Olorun.png",
+   "https://enka.network/ui/UI_AvatarIcon_Olorun.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/11/18/e4830690f8b6a1ebb02cfbc8ce955671_8091252479018770784.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Olorun.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Olorun.png"
+  ]
  },
  {
   "name": "Prune",
@@ -909,8 +1622,16 @@
   "title": "Childlike Dreams Cherished",
   "description": "A diminutive Witch Hunter who has journeyed all the way from Nod-Krai with the singular purpose of rooting out a witch who, to hear her tell it, has committed every sin imaginable — including bullying little kids!",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Prune.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Prune.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Prune.png",
+   "https://enka.network/ui/UI_AvatarIcon_Prune.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/05/19/51e83d3537b37acc3f422910fe5bef82_3083259311239382441.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Prune.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Prune.png"
+  ]
  },
  {
   "name": "Qiqi",
@@ -920,8 +1641,17 @@
   "title": "Icy Resurrection",
   "description": "An apprentice and herb gatherer at Bubu Pharmacy. An undead with a bone-white complexion, she seldom has much in the way of words or emotion.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Qiqi.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qiqi.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Qiqi.png",
+   "https://enka.network/ui/UI_AvatarIcon_Qiqi.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Qiqi_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Qiqi.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Qiqi.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20200828/2020082817145380161.png"
+  ]
  },
  {
   "name": "Raiden Shogun",
@@ -931,8 +1661,17 @@
   "title": "Plane of Euthymia",
   "description": "Her Excellency, the Almighty Narukami Ogosho, who promised the people of Inazuma an unchanging Eternity.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shougun.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shougun.png",
+   "https://enka.network/ui/UI_AvatarIcon_Shougun.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Raiden Shogun_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shougun.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/fdcbc9ef8859b7077d92ae38d925e15e_4430297517104014075.png"
+  ]
  },
  {
   "name": "Razor",
@@ -942,8 +1681,17 @@
   "title": "Wolf Boy",
   "description": "A boy who lives among the wolves in Wolvendom of Mondstadt, away from human civilization. As agile as lightning.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Razor.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Razor.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Razor.png",
+   "https://enka.network/ui/UI_AvatarIcon_Razor.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Razor_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Razor.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Razor.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/a1594317bbd0cefeb7da501f9879375b_2033485936169222365.png"
+  ]
  },
  {
   "name": "Rosaria",
@@ -953,8 +1701,17 @@
   "title": "Thorny Benevolence",
   "description": "A sister of the church, though you wouldn't know it if it weren't for her attire. Known for her sharp, cold words and manner, she often works alone.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Rosaria.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Rosaria.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Rosaria.png",
+   "https://enka.network/ui/UI_AvatarIcon_Rosaria.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Rosaria_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Rosaria.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Rosaria.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/104817/54dc681e2d8ac63f61012557b2f5e70b_8355821143127517203.png"
+  ]
  },
  {
   "name": "Sandrone",
@@ -964,8 +1721,16 @@
   "title": "Mirrored Analysis",
   "description": "The Seventh of the Fatui Harbingers, \"Marionette.\" Interprets all phenomena through the prism of mathematics, and is an elegant lady who is never absent from a tea party.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_MarionetteNew.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_MarionetteNew.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_MarionetteNew.png",
+   "https://enka.network/ui/UI_AvatarIcon_MarionetteNew.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/06/29/4ee285b198b7bb8dba2a0a63aa9ffc9f_7866102664638374858.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_MarionetteNew.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_MarionetteNew.png"
+  ]
  },
  {
   "name": "Sangonomiya Kokomi",
@@ -975,8 +1740,17 @@
   "title": "Pearl of Wisdom",
   "description": "The Divine Priestess of Watatsumi Island. All of the island's affairs are at this young lady's fingertips.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Kokomi.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kokomi.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Kokomi.png",
+   "https://enka.network/ui/UI_AvatarIcon_Kokomi.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Sangonomiya Kokomi_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Kokomi.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Kokomi.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/8ca5953fb331d71bc880496f5e8b7745_3256211802655370131.png"
+  ]
  },
  {
   "name": "Sayu",
@@ -986,8 +1760,17 @@
   "title": "Mujina Ninja",
   "description": "A pint-sized ninja attached to the Shuumatsuban, who always seems sleep-deprived.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Sayu.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sayu.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sayu.png",
+   "https://enka.network/ui/UI_AvatarIcon_Sayu.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sayu.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Sayu_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sayu.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Sayu.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/982542a6c0e2dfb628a4f087fa6bde5d_2557212138563128041.png"
+  ]
  },
  {
   "name": "Sethos",
@@ -997,8 +1780,17 @@
   "title": "Wisdom's Measure",
   "description": "The Temple of Silence's heir. Burdened with secrets, he comes from the sands.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Sethos.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sethos.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sethos.png",
+   "https://enka.network/ui/UI_AvatarIcon_Sethos.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/04/35428890/cdb7abfcb86138e5b618946a5466d442_6414132746291261116.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sethos.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Sethos.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/123866/319ed1f88483c45871108260fc92586b_5839855303457551312.png"
+  ]
  },
  {
   "name": "Shenhe",
@@ -1008,8 +1800,17 @@
   "title": "Lonesome Transcendence",
   "description": "An adepti disciple with a most unusual air about her. Having spent much time cultivating in isolation in Liyue's mountains, she has become every bit as cool and distant as the adepti themselves.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Shenhe.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shenhe.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Shenhe.png",
+   "https://enka.network/ui/UI_AvatarIcon_Shenhe.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Shenhe_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Shenhe.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Shenhe.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/cb95a5b5d57165a4970d801c5dcf0435_6784858246585696705.png"
+  ]
  },
  {
   "name": "Shikanoin Heizou",
@@ -1019,8 +1820,17 @@
   "title": "Analytical Harmony",
   "description": "A young prodigy detective from the Tenryou Commission. His senses are sharp and his thoughts are clear.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Heizo.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Heizo.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Heizo.png",
+   "https://enka.network/ui/UI_AvatarIcon_Heizo.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Shikanoin Heizou_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Heizo.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Heizo.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/07/c20ab407d9316480290f7c690836f35c_2106028234032197103.png"
+  ]
  },
  {
   "name": "Sigewinne",
@@ -1030,8 +1840,17 @@
   "title": "Wondrous Dragonheir",
   "description": "A Melusine and the Fortress of Meropide's head nurse. She cares equally for every convict locked in the undersea prison.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Sigewinne.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sigewinne.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sigewinne.png",
+   "https://enka.network/ui/UI_AvatarIcon_Sigewinne.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/06/26/35428890/2d607aa4d729030ea04f79919257e311_1172370997840232141.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sigewinne.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Sigewinne.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/124105/22609467819303b436883092635ae97a_5002591570143526700.png"
+  ]
  },
  {
   "name": "Sucrose",
@@ -1041,8 +1860,17 @@
   "title": "Harmless Sweetie",
   "description": "An alchemist filled with curiosity about all things. She researches bio-alchemy.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Sucrose.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sucrose.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Sucrose.png",
+   "https://enka.network/ui/UI_AvatarIcon_Sucrose.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Sucrose_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Sucrose.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Sucrose.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/448bc697f852e5726717fa2be839eedc_8541949366334435361.png"
+  ]
  },
  {
   "name": "Tartaglia",
@@ -1052,8 +1880,17 @@
   "title": "Childe",
   "description": "No. 11 of The Harbingers, also known as \"Childe.\" His name is highly feared on the battlefield.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Tartaglia.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tartaglia.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tartaglia.png",
+   "https://enka.network/ui/UI_AvatarIcon_Tartaglia.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Tartaglia_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tartaglia.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Tartaglia.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20201103/2020110321160453386.png"
+  ]
  },
  {
   "name": "Thoma",
@@ -1063,8 +1900,17 @@
   "title": "Protector From Afar",
   "description": "The Kamisato Clan's housekeeper. A well-known \"fixer\" in Inazuma.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Tohma.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tohma.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tohma.png",
+   "https://enka.network/ui/UI_AvatarIcon_Tohma.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Thoma_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tohma.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Tohma.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/9d753f7cee1ed5c645340d6396c50c46_5113716789151737645.png"
+  ]
  },
  {
   "name": "Tighnari",
@@ -1074,8 +1920,17 @@
   "title": "Verdant Strider",
   "description": "A young researcher well-versed in botany who currently serves as a Forest Watcher in Avidya Forest. He is a straight shooter with a warm heart — and a dab hand at guiding even the dullest of pupils.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Tighnari.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tighnari.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Tighnari.png",
+   "https://enka.network/ui/UI_AvatarIcon_Tighnari.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/08/22/35428890/497dd6fac3d3c652a367c67428550747_306268558608889633.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Tighnari.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Tighnari.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/08/23/a15445b2b2e4443398eabf3b479f49e7_2848574930993769772.png"
+  ]
  },
  {
   "name": "Valeriy",
@@ -1085,8 +1940,16 @@
   "title": "Fort Fulguration",
   "description": "Commander of the Special Assignments Battalion. A soldier skilled at protecting key personnel and keeping operations on track.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Valeriy.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Valeriy.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Valeriy.png",
+   "https://enka.network/ui/UI_AvatarIcon_Valeriy.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/11/04/08b8d6675d4ddf956f7d46aba8d51fd1_3498151149710385733.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Valeriy.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Valeriy.png"
+  ]
  },
  {
   "name": "Varesa",
@@ -1096,8 +1959,16 @@
   "title": "Strength in Serenity",
   "description": "A laid-back orchard manager and warrior of the Collective of Plenty. An aspiring hero who hungers for justice... and lots and lots of food!",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Varesa.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varesa.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varesa.png",
+   "https://enka.network/ui/UI_AvatarIcon_Varesa.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/03/25/a54efe1bb7e82a589b9af44683a696ca_8635138146175164187.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varesa.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Varesa.png"
+  ]
  },
  {
   "name": "Varka",
@@ -1107,8 +1978,16 @@
   "title": "Knight of Boreas",
   "description": "Grand Master of the Knights of Favonius. Knight of Boreas, protector of Mondstadt.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Varka.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varka.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Varka.png",
+   "https://enka.network/ui/UI_AvatarIcon_Varka.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/02/21/553feb81c3bbc5e3bc69a765e157c33f_8250978205515428490.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Varka.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Varka.png"
+  ]
  },
  {
   "name": "Venti",
@@ -1118,8 +1997,17 @@
   "title": "Windborne Bard",
   "description": "One of the many bards of Mondstadt, who freely wanders the city's streets and alleys.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Venti.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Venti.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Venti.png",
+   "https://enka.network/ui/UI_AvatarIcon_Venti.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Venti.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Venti_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Venti.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Venti.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/965e940e6caafe8fbd4bf0e17653000b_4508958090491775485.png"
+  ]
  },
  {
   "name": "Vesna",
@@ -1129,8 +2017,16 @@
   "title": "Snowy Banquet's Sharp Blade",
   "description": "Commander of the Druzhna and the Tsaritsa's keen blade.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Vesna.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vesna.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vesna.png",
+   "https://enka.network/ui/UI_AvatarIcon_Vesna.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vesna.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/20/5aa0d3ab5845c5926d388e3dd9077ab4_881544340488400495.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vesna.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Vesna.png"
+  ]
  },
  {
   "name": "Vodyanitsa",
@@ -1140,8 +2036,16 @@
   "title": "Lingering Siren-Song",
   "description": "Prima Donna of the Korolevskiy Troupe and a Water Imp who has parted from her kin.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Vodyanitsa.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vodyanitsa.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Vodyanitsa.png",
+   "https://enka.network/ui/UI_AvatarIcon_Vodyanitsa.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2026/09/21/e106be431d7c8ebbb9607b032fc66e3d_995961298610120887.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Vodyanitsa.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Vodyanitsa.png"
+  ]
  },
  {
   "name": "Wanderer",
@@ -1151,8 +2055,17 @@
   "title": "Eons Adrift",
   "description": "A wayfaring figure whose identity is a mystery. He dresses like a mountain ascetic, but he certainly does not act the part.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Wanderer.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wanderer.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wanderer.png",
+   "https://enka.network/ui/UI_AvatarIcon_Wanderer.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2022/12/05/35428890/24d97a22be742fb732ea96f625d1faac_2495743636540582085.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wanderer.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Wanderer.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/11/28/d44dde6ef8b8b1963b06a94d3ea0186b_7722607396547674191.png"
+  ]
  },
  {
   "name": "Wriothesley",
@@ -1162,8 +2075,17 @@
   "title": "Emissary of Solitary Iniquity",
   "description": "Duke of the Fortress of Meropide, Lord Incognito of the murky depths.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Wriothesley.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wriothesley.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Wriothesley.png",
+   "https://enka.network/ui/UI_AvatarIcon_Wriothesley.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/10/15/35428890/31a0eb2dec5d69ca8dd7616572136b8b_8886987124386670150.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Wriothesley.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Wriothesley.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/09/15/dc378808e6f7d2109a95186b0f312773_225064411558331279.png"
+  ]
  },
  {
   "name": "Xiangling",
@@ -1173,8 +2095,17 @@
   "title": "Exquisite Delicacy",
   "description": "A renowned chef from Liyue. She's extremely passionate about cooking and excels at making her signature hot and spicy dishes.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiangling.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiangling.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiangling.png",
+   "https://enka.network/ui/UI_AvatarIcon_Xiangling.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiangling_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiangling.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Xiangling.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/1169862f9fa35734b06ce09c96dad9ae_3683516363976115873.png"
+  ]
  },
  {
   "name": "Xianyun",
@@ -1184,8 +2115,17 @@
   "title": "Passerine Herald",
   "description": "One of the Mighty and Illuminated Adepti of Jueyun, known as \"Cloud Retainer.\" Expert in all kinds of mechanical contraptions, her heart now turns towards the affairs of the mortal world, through which she walks under the name \"Xianyun.\"",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Liuyun.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liuyun.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Liuyun.png",
+   "https://enka.network/ui/UI_AvatarIcon_Liuyun.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liuyun.png",
+   "https://act-upload.hoyoverse.com/event-ugc-hoyowiki/2024/01/29/35428890/2c2be27f8876e9435ab8c8b933b8408c_7973851751945394462.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Liuyun.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Liuyun.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/119401/d90148725e88befcb5ab715daff4fb78_7567749653854887214.png"
+  ]
  },
  {
   "name": "Xiao",
@@ -1195,8 +2135,17 @@
   "title": "Vigilant Yaksha",
   "description": "A yaksha adeptus who defends Liyue. Also heralded as the \"Conqueror of Demons\" and \"Vigilant Yaksha.\"",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiao.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiao.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xiao.png",
+   "https://enka.network/ui/UI_AvatarIcon_Xiao.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiao.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Xiao_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xiao.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Xiao.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/930f3ce55517e3c711a962c82e4639c0_8691377287489555826.png"
+  ]
  },
  {
   "name": "Xilonen",
@@ -1206,8 +2155,17 @@
   "title": "Ardent Flames Forge the Soul",
   "description": "A Name Engraver of the Nanatzcayan, she is especially skilled at finding a good balance between the heavy responsibilities of her job and living well.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Xilonen.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xilonen.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xilonen.png",
+   "https://enka.network/ui/UI_AvatarIcon_Xilonen.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2024/09/25/b07074c2b9040516fd240b6b8d65c011_2487211347344319683.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xilonen.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Xilonen.png",
+   "https://fastcdn.hoyoverse.com/content-v2/hk4e/126103/0dca02ec950a9713e811f2aee6169ba6_1602207587041151783.png"
+  ]
  },
  {
   "name": "Xingqiu",
@@ -1217,8 +2175,17 @@
   "title": "Juvenile Galant",
   "description": "A young man carrying a longsword who is frequently seen at book booths. He has a chivalrous heart and yearns for justice and fairness for all.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Xingqiu.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xingqiu.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xingqiu.png",
+   "https://enka.network/ui/UI_AvatarIcon_Xingqiu.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Xingqiu_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xingqiu.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Xingqiu.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/4569d28adb1d8fa4394b8d02886abe7a_3572531197847481774.png"
+  ]
  },
  {
   "name": "Xinyan",
@@ -1228,8 +2195,17 @@
   "title": "Blazing Riff",
   "description": "Liyue's sole rock 'n' roll musician. She rebels against ossified prejudices using her music and passionate singing.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Xinyan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xinyan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Xinyan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Xinyan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Xinyan_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Xinyan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Xinyan.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/3deca8e73a03e779087b74ebeac883cb_7694328369896454033.png"
+  ]
  },
  {
   "name": "Yae Miko",
@@ -1239,8 +2215,17 @@
   "title": "Astute Amusement",
   "description": "Lady Guuji of the Grand Narukami Shrine. Also serves as the editor-in-chief of Yae Publishing House. Unimaginable intelligence and cunning are hidden under her beautiful appearance.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Yae.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yae.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yae.png",
+   "https://enka.network/ui/UI_AvatarIcon_Yae.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Yae Miko_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yae.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Yae.png",
+   "https://webstatic.hoyoverse.com/upload/uploadstatic/contentweb/20220208/2022020815142412039.png"
+  ]
  },
  {
   "name": "Yanfei",
@@ -1250,8 +2235,17 @@
   "title": "Wise Innocence",
   "description": "A well-known legal adviser active in Liyue Harbor. A brilliant young lady in whose veins runs the blood of an illuminated beast.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Feiyan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Feiyan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Feiyan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Feiyan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Yanfei_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Feiyan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Feiyan.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/494f7aa4668cb7fe2d6d0463e7cc835f_4533806775377872955.png"
+  ]
  },
  {
   "name": "Yaoyao",
@@ -1261,8 +2255,17 @@
   "title": "Burgeoning Grace",
   "description": "Streetward Rambler's youngest disciple. A gentle and caring \"little adult.\"",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Yaoyao.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yaoyao.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yaoyao.png",
+   "https://enka.network/ui/UI_AvatarIcon_Yaoyao.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
+   "https://upload-static.hoyoverse.com/hoyolab-wiki/2023/01/15/35428890/5bc9df1fb67391e4c8080da3d855de53_8974356791001371659.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yaoyao.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Yaoyao.png",
+   "https://webstatic.hoyoverse.com/upload/op-public/2023/01/16/52985680295fe1bf3b9eebbbace892f6_2359952543393457185.png"
+  ]
  },
  {
   "name": "Yelan",
@@ -1272,8 +2275,17 @@
   "title": "Valley Orchid",
   "description": "A mysterious person who claims to work for the Ministry of Civil Affairs, but is a \"non-entity\" on the Ministry of Civil Affairs' list.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Yelan.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yelan.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yelan.png",
+   "https://enka.network/ui/UI_AvatarIcon_Yelan.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Yelan_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yelan.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Yelan.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/073932dc472fa00623cefb70a18df516_1986871510991586178.png"
+  ]
  },
  {
   "name": "Yoimiya",
@@ -1283,8 +2295,17 @@
   "title": "Frolicking Flames",
   "description": "Owner of Naganohara Fireworks. Known as the \"Queen of the Summer Festival,\" she excels in her craft of creating fireworks that symbolize people's hopes and dreams.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Yoimiya.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yoimiya.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yoimiya.png",
+   "https://enka.network/ui/UI_AvatarIcon_Yoimiya.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Yoimiya_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yoimiya.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Yoimiya.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/593e6a6d5d8836ca2ab5c27a98593e58_2669475025677636265.png"
+  ]
  },
  {
   "name": "Yumemizuki Mizuki",
@@ -1294,8 +2315,16 @@
   "title": "Embrace of Enchanting Dreams",
   "description": "A shareholder of Aisa Bathhouse, a baku, and a clinical psychologist. Dedicated to the dispersal of nightmares, and to bringing people peace of mind.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Mizuki.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mizuki.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Mizuki.png",
+   "https://enka.network/ui/UI_AvatarIcon_Mizuki.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
+   "https://act-webstatic.hoyoverse.com/event-static-hoyowiki-admin/2025/02/08/11662c12fb353d88bd2b20a2726c9f1c_8013472600677983943.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Mizuki.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Mizuki.png"
+  ]
  },
  {
   "name": "Yun Jin",
@@ -1305,8 +2334,17 @@
   "title": "Stage Lucida",
   "description": "A renowned Liyue opera singer who is skilled in both playwriting and singing. Her style is one-of-a-kind, exquisite and delicate, much like the person herself.",
   "rarity": 4,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Yunjin.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yunjin.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Yunjin.png",
+   "https://enka.network/ui/UI_AvatarIcon_Yunjin.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yunjin.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Yun Jin_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Yunjin.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Yunjin.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/974d7a34d3cc71f74ac98e50d4b935fc_1119374554505290278.png"
+  ]
  },
  {
   "name": "Zhongli",
@@ -1316,7 +2354,16 @@
   "title": "Vago Mundo",
   "description": "A mysterious expert contracted by the Wangsheng Funeral Parlor. Extremely knowledgeable in all things.",
   "rarity": 5,
-  "splash": "https://enka.network/ui/UI_Gacha_AvatarImg_Zhongli.png",
-  "image": "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zhongli.png"
+  "icons": [
+   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zhongli.png",
+   "https://enka.network/ui/UI_AvatarIcon_Zhongli.png",
+   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zhongli.png",
+   "https://bbs.hoyolab.com/hoyowiki/picture/character/Zhongli_icon.png"
+  ],
+  "splashes": [
+   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zhongli.png",
+   "https://enka.network/ui/UI_Gacha_AvatarImg_Zhongli.png",
+   "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/e699d7e2413ed5dfb384ee48c2b872d3_2081056854784197634.png"
+  ]
  }
 ]

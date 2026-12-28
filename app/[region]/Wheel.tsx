@@ -1,8 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 import { useState } from "react";
+import Pic from "../Pic";
 
-type Character = { name: string; element: string; weapon: string; title: string; description: string; image: string; splash: string; rarity: number };
+type Character = { name: string; element: string; weapon: string; title: string; description: string; icons: string[]; splashes: string[]; rarity: number };
 
 const STEP = 24; // degrees between icons on the wheel
 
@@ -19,8 +20,7 @@ export default function Wheel({ cast }: { cast: Character[] }) {
     <section className="wheel" aria-label="Characters"
       onKeyDown={(e) => { if (e.key === "ArrowDown") { e.preventDefault(); setTurn(turn + 1); } if (e.key === "ArrowUp") { e.preventDefault(); setTurn(turn - 1); } }}>
       <div className="splash" data-name={c.name}>
-        <img key={c.name} src={c.splash || c.image} alt={c.name} referrerPolicy="no-referrer"
-          onError={(e) => { if (e.currentTarget.src !== c.image) e.currentTarget.src = c.image; }} />
+        <Pic key={c.name} srcs={[...c.splashes, ...c.icons]} alt={c.name} label={c.name} />
       </div>
 
       <div className="info" key={c.name} aria-live="polite">
@@ -43,7 +43,7 @@ export default function Wheel({ cast }: { cast: Character[] }) {
             <button key={x.name} className={o === 0 ? "orb on" : "orb"} aria-label={x.name} aria-pressed={o === 0}
               tabIndex={shown ? 0 : -1} onClick={() => setTurn(turn + o)}
               style={{ "--a": `${o * STEP}deg`, "--back": `${-o * STEP}deg`, opacity: shown ? 1 : 0, pointerEvents: shown ? "auto" : "none" } as React.CSSProperties}>
-              <img src={x.image} alt="" loading="lazy" referrerPolicy="no-referrer" />
+              <Pic srcs={x.icons} alt="" label={x.name} />
             </button>
           );
         })}

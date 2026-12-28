@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
 import Wheel from "./Wheel";
+import Places from "./Places";
 import Particles from "./Particles";
 import { notFound } from "next/navigation";
 import { regions } from "../data/regions";
@@ -36,6 +37,7 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
           </div>
         </section>
       )}
+      <Places region={g.name} />
       <h2 data-paimon="Pick a face on the wheel to hear about them!">Characters</h2>
       <Wheel key={g.slug} cast={cast} />
       <h2 data-paimon="Remember what we did here?">The Traveler here</h2>

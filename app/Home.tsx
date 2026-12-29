@@ -175,7 +175,7 @@ export default function Home() {
             <h3>{g.name}</h3><span>{g.chapter}</span>
           </Link>
         ))}
-        <footer>Fan-made site, not affiliated with HoYoverse. Lore summarized from the Genshin Impact Wiki.</footer>
+        <footer>Fan-made site, not affiliated with HoYoverse. Fontaine art by HIMAEART. Lore summarized from the Genshin Impact Wiki.</footer>
       </section>
     </main>
   );

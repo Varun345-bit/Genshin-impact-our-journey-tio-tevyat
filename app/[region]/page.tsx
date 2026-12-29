@@ -24,7 +24,8 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
       <header data-paimon={`This is ${g.name}! Scroll down and Paimon will show you around.`} className="region-hero" style={g.bg ? { backgroundImage: `url("${g.bg}")` } : undefined}>
         <img className="emblem" src={`/nations/${g.slug}.png`} alt="" />
         <h1>{g.name}</h1>
-        <img className="element" src={`/elements/${g.element}-element-genshin-impact-wiki-guide.png`} alt={g.element} />
+        <img className="vision" src={`/visions/${g.element}.png`} alt={`${g.element} Vision`} />
+        {g.slug === "fontaine" && <small className="credit">Art: HIMAEART</small>}
       </header>
       {g.lore && <p className="prose">{g.lore}</p>}
       {g.archon && (

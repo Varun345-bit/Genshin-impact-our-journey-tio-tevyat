@@ -3,23 +3,61 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Pic from "../Pic";
 import viewpoints from "../data/viewpoints.json";
 
-const key = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
+// Ignores accents, punctuation, capitals and a leading "The" when comparing names.
+const key = (name: string) =>
+  name.normalize("NFD").toLowerCase().replace(/^the /, "").replace(/[^a-z0-9]/g, "");
 
-// Asks the Genshin wiki for the address of each "Viewpoint <name>.png" picture, 50 at a time.
-async function findPictures(names: string[]) {
+// Your own pictures win over the wiki. Save a file in public/viewpoints and add a line, for example:
+// "Guhua Sword-Washing Pool": "/viewpoints/guhua.jpg",
+const mine: Record<string, string> = {
+};
+
+type Page = { title: string; imageinfo?: { thumburl: string }[] };
+type Reply = { query?: { pages?: Record<string, Page>; redirects?: { from: string; to: string }[] }; continue?: Record<string, string> };
+
+async function wiki(extra: Record<string, string>): Promise<Reply> {
+  const query = new URLSearchParams({ action: "query", format: "json", origin: "*", prop: "imageinfo", iiprop: "url", iiurlwidth: "800", ...extra });
+  return (await fetch(`https://genshin-impact.fandom.com/api.php?${query}`)).json();
+}
+
+const fileKey = (title: string) => key(title.replace(/^File:Viewpoint |\.(png|jpe?g)$/gi, ""));
+
+// Finds the "Viewpoint <name>" pictures: exact file names first, then a wiki search for the rest.
+async function findPictures(region: string, names: string[], show: (found: Record<string, string>) => void) {
   const found: Record<string, string> = {};
-  for (let i = 0; i < names.length; i += 50) {
-    const query = new URLSearchParams({
-      action: "query", format: "json", origin: "*", redirects: "1", prop: "imageinfo", iiprop: "url", iiurlwidth: "800",
-      titles: names.slice(i, i + 50).map((n) => `File:Viewpoint ${n}.png`).join("|"),
-    });
-    const data = await (await fetch(`https://genshin-impact.fandom.com/api.php?${query}`)).json();
-    for (const page of Object.values<{ title: string; imageinfo?: { thumburl: string }[] }>(data.query?.pages ?? {})) {
+  // Some files are .jpg, or keep the quote marks in their name.
+  const titles = names.flatMap((n) => [n, `"${n}"`].flatMap((v) => [`File:Viewpoint ${v}.png`, `File:Viewpoint ${v}.jpg`]));
+  for (let i = 0; i < titles.length; i += 50) {
+    const data = await wiki({ redirects: "1", titles: titles.slice(i, i + 50).join("|") });
+    const renamed = new Map((data.query?.redirects ?? []).map((r) => [r.to, r.from]));
+    for (const page of Object.values(data.query?.pages ?? {})) {
       const url = page.imageinfo?.[0]?.thumburl;
-      if (url) found[key(page.title.replace(/^File:Viewpoint |\.png$/g, ""))] = url;
+      if (url) found[fileKey(renamed.get(page.title) ?? page.title)] = url;
     }
+    show({ ...found });
   }
-  return found;
+  // Next, look through every picture on the wiki's page for this region.
+  let more: Record<string, string> = {};
+  do {
+    const data = await wiki({ titles: `Viewpoint/${region}`, generator: "images", gimlimit: "50", ...more });
+    const pages = Object.values(data.query?.pages ?? {}).filter((p) => !p.title.includes("Location"));
+    for (const name of names.filter((n) => !found[key(n)])) {
+      const url = pages.find((p) => fileKey(p.title) === key(name))?.imageinfo?.[0]?.thumburl;
+      if (url) found[key(name)] = url;
+    }
+    show({ ...found });
+    more = data.continue ?? {};
+  } while (Object.keys(more).length);
+
+  for (const name of names.filter((n) => !found[key(n)])) {
+    const data = await wiki({ generator: "search", gsrnamespace: "6", gsrlimit: "8", gsrsearch: `Viewpoint ${name}` });
+    // Skip the "Viewpoint Location" files, which are maps.
+    const match = Object.values(data.query?.pages ?? {}).find(
+      (p) => !p.title.includes("Location") && fileKey(p.title).includes(key(name)),
+    );
+    const url = match?.imageinfo?.[0]?.thumburl;
+    if (url) { found[key(name)] = url; show({ ...found }); }
+  }
 }
 
 const lines = [
@@ -38,7 +76,7 @@ export default function Places({ region }: { region: string }) {
   const album = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    findPictures(list.map((p) => p.name)).then(setPictures).catch(() => {});
+    findPictures(region, list.map((p) => p.name), setPictures).catch(() => {});
     // Each photo drops onto the table when you reach it.
     const seen = new IntersectionObserver((entries) => {
       entries.filter((e) => e.isIntersecting).forEach((e, i) => {
@@ -49,13 +87,13 @@ export default function Places({ region }: { region: string }) {
     }, { threshold: 0.15 });
     table.current?.querySelectorAll(".photo").forEach((el) => seen.observe(el));
     return () => seen.disconnect();
-  }, [list]);
+  }, [region, list]);
 
   if (!list.length) return null;
   const memory = (i: number) => list[i].memory || lines[i % lines.length](list[i].area);
   const here = list[Math.min(open, list.length - 1)];
   const step = (by: number) => setOpen((open + by + list.length) % list.length);
-  const picture = (name: string) => [pictures[key(name)]].filter(Boolean);
+  const picture = (name: string) => [mine[name], pictures[key(name)]].filter(Boolean);
 
   return (
     <section className="places">

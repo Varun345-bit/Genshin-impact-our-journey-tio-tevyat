@@ -390,8 +390,13 @@ html::-webkit-scrollbar,.home *::-webkit-scrollbar,.wheel .ring::-webkit-scrollb
 @media (max-width:600px){.table{grid-template-columns:1fr 1fr;padding:24px 10px;gap:4px}.photo button{padding:6px 6px 4px}.photo .hand{font-size:.68rem}}
 @media (prefers-reduced-motion:reduce){.photo{opacity:1;transform:rotate(var(--r));transition:none}.album[open]{animation:none}}
 .page .album h3{color:#3b2a1c}
-
 /* Roomier memory table. */
 .places{width:96vw;max-width:1700px}
 .table{gap:56px 40px;padding:90px 64px;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr))}
 @media (max-width:600px){.table{grid-template-columns:1fr 1fr;gap:30px 14px;padding:44px 18px}}
+/* ---- Vision on each region banner ---- */
+.region-hero{position:relative}
+.vision{width:clamp(80px,12vw,150px);height:clamp(80px,12vw,150px);margin:0 0 0 auto;object-fit:contain;animation:bob 3s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -12px}}
+.region-hero .credit{position:absolute;right:12px;top:70px;padding:3px 10px;border-radius:12px;background:#000a;color:#fff;font:500 .8rem Inter,system-ui,sans-serif;text-shadow:none}
+@media (prefers-reduced-motion:reduce){.vision{animation:none}}

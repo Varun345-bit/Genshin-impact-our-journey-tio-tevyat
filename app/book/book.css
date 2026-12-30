@@ -71,3 +71,23 @@ body:has(.journal) .guide{bottom:0!important;left:auto!important;right:4px;width
 body:has(.journal) .guide p{display:none}
 }
 @media (prefers-reduced-motion:reduce){.ink h2{clip-path:none}.ink p,.ink ul,.ink small,.ink .marks{opacity:1;filter:none;transition:none}}
+/* several photos pasted on one page */
+.stack-photos{display:flex;flex-direction:column;gap:1.5vh;align-items:center}
+.stack-photos .photo-box{width:78%}
+.stack-photos .photo-box:nth-child(2){rotate:2deg}
+.stack-photos .photo-box:nth-child(3){rotate:-2.5deg}
+.stack-photos img{max-height:19vh}
+.stack-photos.n2 img{max-height:26vh}
+.stack-photos+.sketches img{height:9vh}
+.seals a{background-size:cover;background-position:center;text-shadow:0 1px 4px #000,0 0 8px #000;min-height:13vh;justify-content:flex-end}
+@media (max-width:800px){.stack-photos img,.stack-photos.n2 img{max-height:16vh}}
+/* Three Archon War pictures, laid like photos on the page */
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.collage .photo-box{padding:5px 5px 8px}
+.collage .photo-box:first-child{grid-column:1/-1}
+.collage .photo-box:nth-child(3){rotate:1.6deg}
+.collage .photo-box img{aspect-ratio:16/9;max-height:26vh}
+/* Each nation seal carries its mural as a small book cover */
+.seals a{background:linear-gradient(#0f3b4700 45%,#0f1f2ee6 90%),var(--mural) center/170%;aspect-ratio:2.3/1;justify-content:flex-end;border-radius:6px 14px 14px 6px;border-left-width:7px}
+.seals img{width:min(34px,4vh);height:min(34px,4vh)}
+@media (max-width:800px){.collage .photo-box img{max-height:12vh}}

@@ -400,19 +400,3 @@ html::-webkit-scrollbar,.home *::-webkit-scrollbar,.wheel .ring::-webkit-scrollb
 @keyframes bob{to{translate:0 -12px}}
 .region-hero .credit{position:absolute;right:12px;top:70px;padding:3px 10px;border-radius:12px;background:#000a;color:#fff;font:500 .8rem Inter,system-ui,sans-serif;text-shadow:none}
 @media (prefers-reduced-motion:reduce){.vision{animation:none}}
-/* ---- Region banners show the whole painting ---- */
-
-@media (max-width:600px){.region-hero{padding:8px}.region-hero h1{font-size:1.7rem}.region-hero .emblem{width:44px;height:44px;margin-right:8px}.region-hero .vision{width:52px;height:52px}}
-/* ---- Region murals: banner and opening cover ---- */
-.page .region-hero{height:auto;min-height:0;aspect-ratio:16/9;width:min(1200px,96vw);margin-left:0;left:50%;translate:-50% 0;box-sizing:border-box;background-size:cover;margin-top:64px;border-radius:14px}
-.region-cover{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:0;border:0;background:#05060fee;cursor:pointer;perspective:2200px}
-.region-cover .leaf{position:relative;display:block;width:min(1100px,94vw);border:6px solid #d9b25f;border-radius:6px 18px 18px 6px;box-shadow:0 30px 70px #000,inset 0 0 0 4px #000a;transform-origin:left center}
-.region-cover .leaf>img{display:block;width:100%;height:auto;margin:0;aspect-ratio:16/9;object-fit:cover}
-.region-cover .plate{position:absolute;left:50%;bottom:-28px;translate:-50% 0;display:flex;align-items:center;gap:14px;padding:6px 20px;border-radius:50px;background:#0b1026ee;border:2px solid #d9b25f;color:#f5e3b3;white-space:nowrap}
-.region-cover .plate img{width:56px;height:56px;margin:0;object-fit:contain}
-.region-cover b{font:700 clamp(1.2rem,4vw,2.4rem) Georgia,serif;text-transform:uppercase}
-.region-cover.opening{animation:fade 1.3s .3s forwards;pointer-events:none}
-.region-cover.opening .leaf{animation:swing 1.3s forwards cubic-bezier(.5,0,.3,1)}
-@keyframes swing{to{transform:rotateY(-105deg)}}
-@keyframes fade{to{opacity:0}}
-@media (max-width:600px){.region-hero .emblem{width:44px;height:44px;margin-right:8px}.region-hero h1{font-size:1.5rem}.page .region-hero{padding:8px}.region-hero .vision{width:52px;height:52px}.region-cover .plate img{width:36px;height:36px}}

@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Title from "../Title";
+import Table from "./Table";
 import { spreads } from "./pages";
 import "./book.css";
 
@@ -106,6 +107,7 @@ export default function Book() {
   return (
     <div className="journal" ref={ref} style={{ height: `${count * 85 + 100}vh` }}>
       <div className="desk">
+        <Table />
         <div className={`book ${phone ? "single" : ""}`} style={{ "--read": at / count } as React.CSSProperties}>
           <div className="board" />
           <div className="base">{page(count, "face front page", phone ? <>{last.left}{last.right}</> : last.right)}</div>

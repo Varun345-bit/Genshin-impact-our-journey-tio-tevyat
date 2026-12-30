@@ -1,12 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
-import Wheel from "./Wheel";
-import Cover from "./Cover";
+import { notFound } from "next/navigation";
 import Places from "./Places";
 import Particles from "./Particles";
-import { notFound } from "next/navigation";
+import Wheel from "./Wheel";
 import { regions } from "../data/regions";
 import characters from "../data/characters.json";
+import "./atlas.css";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => regions.map((g) => ({ region: g.slug }));
@@ -16,42 +16,58 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
   const g = regions.find((x) => x.slug === region);
   if (!g) notFound();
   const cast = characters.filter((c) => c.region === g.name);
-
   const nextRegion = regions[regions.indexOf(g) + 1];
-
   // Nod-Krai uses the Moon Wheel instead of an elemental Vision.
   const vision = `/visions/${g.slug === "nod-krai" ? "moon" : g.element}.png`;
 
   return (
-    <main className="page" style={{ "--accent": g.color } as React.CSSProperties}>
+    <main className="page atlas" style={{ "--accent": g.color } as React.CSSProperties}>
       <Particles region={g.slug} color={g.color} />
-      <Cover key={g.slug} slug={g.slug} name={g.name} vision={vision} />
-      <header data-paimon={`This is ${g.name}! Scroll down and Paimon will show you around.`} className="region-hero"
-        style={{ backgroundImage: `url("/art/mural-${g.slug}.webp")` }}>
-        <img className="emblem" src={`/nations/${g.slug}.png`} alt="" />
-        <h1>{g.name}</h1>
-        <img className="vision" src={vision} alt={g.slug === "nod-krai" ? "Moon Wheel" : `${g.element} Vision`} />
+
+      <header className="painting" data-paimon={`This is ${g.name}! Scroll down and Paimon will show you around.`}>
+        <img className="art" src={`/art/mural-${g.slug}.webp`} alt={`Mural of ${g.name}`} />
+        <div className="plate">
+          <img src={`/nations/${g.slug}.png`} alt="" />
+          <h1>{g.name}</h1>
+          <img src={vision} alt="" />
+        </div>
       </header>
-      {g.lore && <p className="prose">{g.lore}</p>}
+
+      {g.lore && (
+        <section className="paper tilt-left">
+          <img className="sprig" src="/desk/inteyvat.png" alt="" />
+          <small>Field notes</small>
+          <p>{g.lore}</p>
+        </section>
+      )}
+
       {g.archon && (
-        <section className="archon" data-paimon={`Meet ${g.archon.name}!`}>
-          {g.archon.image && <img src={g.archon.image} alt={g.archon.name} />}
+        <section className="paper archon-file" data-paimon={`Meet ${g.archon.name}!`}>
+          {g.archon.image && <img className="portrait" src={g.archon.image} alt={g.archon.name} />}
           <div>
+            <small>{g.archon.title}</small>
             <h2>{g.archon.name}</h2>
-            <h3>{g.archon.title}</h3>
-            <p className="prose">{g.archon.bio}</p>
+            <p>{g.archon.bio}</p>
           </div>
         </section>
       )}
+
       <Places region={g.name} />
-      <h2 data-paimon="Pick a face on the wheel to hear about them!">Characters</h2>
+
+      <h2 className="label" data-paimon="Pick a face on the wheel to hear about them!">People we met</h2>
       <Wheel key={g.slug} cast={cast} />
-      <h2 data-paimon="Remember what we did here?">The Traveler here</h2>
-      <p className="prose">{g.journey ?? g.chapter}</p>
-      <Link className="next" href={nextRegion ? `/${nextRegion.slug}` : "/"}>
-        {nextRegion ? `Continue the journey to ${nextRegion.name}` : "Return to the start of the road"}
-      </Link>
-      <footer>Fan-made site, not affiliated with HoYoverse.</footer>
+
+      <section className="paper tilt-right" data-paimon="Remember what we did here?">
+        <small>From the Traveler&apos;s journal</small>
+        <h2>What happened here</h2>
+        <p>{g.journey ?? g.chapter}</p>
+      </section>
+
+      <div className="ways">
+        <Link className="tag" href="/">Back to the journal</Link>
+        {nextRegion && <Link className="tag" href={`/${nextRegion.slug}`}>On to {nextRegion.name} →</Link>}
+      </div>
+      <footer>Fan-made site, not affiliated with HoYoverse. Artwork © HoYoverse.</footer>
     </main>
   );
 }

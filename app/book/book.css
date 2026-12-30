@@ -91,3 +91,29 @@ body:has(.journal) .guide p{display:none}
 .seals a{background:linear-gradient(#0f3b4700 45%,#0f1f2ee6 90%),var(--mural) center/170%;aspect-ratio:2.3/1;justify-content:flex-end;border-radius:6px 14px 14px 6px;border-left-width:7px}
 .seals img{width:min(34px,4vh);height:min(34px,4vh)}
 @media (max-width:800px){.collage .photo-box img{max-height:12vh}}
+/* ---- Things on the desk ---- */
+.table-stuff{position:absolute;inset:0;pointer-events:none}
+.table-stuff img{position:absolute;margin:0;height:auto;filter:drop-shadow(0 10px 10px #000a)}
+.table-stuff .map{left:-3vw;top:3vh;width:min(38vw,560px);rotate:-9deg}
+.table-stuff .flower.one{left:17vw;bottom:-2vh;width:min(10vw,140px);rotate:28deg}
+.table-stuff .flower.two{right:19vw;top:2vh;width:min(7vw,100px);rotate:-38deg}
+.table-stuff .shot{width:min(19vw,270px);padding:8px 8px 24px;background:#fdf8ec}
+.table-stuff .first{right:2vw;top:8vh;rotate:8deg}
+.table-stuff .second{right:6vw;top:40vh;rotate:-6deg}
+.table-stuff .feather{left:21vw;top:12vh;width:min(8vw,110px);rotate:-20deg}
+.table-stuff .lantern{right:4vw;bottom:9vh;width:min(10vw,130px);filter:drop-shadow(0 0 30px #ffb347)}
+.table-stuff .gem{width:min(6vw,80px)}
+.table-stuff .anemo{left:5vw;bottom:20vh;rotate:-14deg}
+.table-stuff .geo{left:12vw;bottom:9vh;rotate:18deg}
+.table-stuff .moon{right:19vw;bottom:8vh}
+.table-stuff .candle{position:absolute;left:3vw;bottom:2vh;width:34vmin;height:34vmin;border-radius:50%;background:radial-gradient(circle,#ffcf7a55,transparent 65%)}
+.book{z-index:2}
+@media (max-width:800px){
+.table-stuff .map{left:-20vw;top:0;width:85vw}
+.table-stuff .flower.one{left:-3vw;bottom:8vh;width:22vw}
+.table-stuff .flower.two{right:-2vw;top:4vh;width:17vw}
+.table-stuff .shot,.table-stuff .feather,.table-stuff .moon,.table-stuff .geo{display:none}
+.table-stuff .anemo{left:auto;right:3vw;bottom:12vh;width:15vw}
+.table-stuff .lantern{right:auto;left:40vw;top:1vh;bottom:auto;width:16vw}
+}
+

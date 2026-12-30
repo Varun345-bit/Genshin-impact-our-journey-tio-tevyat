@@ -10,7 +10,7 @@ const k = (shape: string, count: number, size: number, speedY: number, sway = 0.
 const styles: Record<string, Kind[]> = {
   mondstadt: [k("dot", 40, 2.5, -0.2, 0.4, 1), k("flower", 14, 38, 0.5, 0.8, 0.6, 1), k("feather", 9, 40, 0.4, 1.2, 0.8, 0.6)],
   liyue: [k("diamond", 35, 5, -0.4, 0.2), k("lantern", 10, 58, -0.35, 0.3, 0.1)],
-  inazuma: [k("dot", 45, 2, -1.2, 1.5), k("bolt", 8, 36, -0.3, 0.6)],
+  inazuma: [k("dot", 45, 2, -1.2, 1.5)],
   sumeru: [k("leaf", 80, 5, 0.5, 1, 0.3, 1)],
   fontaine: [k("ring", 80, 6, -0.8, 0.5)],
   natlan: [k("dot", 80, 2.5, -1.4, 0.8, 0.2)],

@@ -1,0 +1,43 @@
+/* Region pages: an explorer's desk, matching the journal on the home page. */
+body:has(.atlas){margin:0;padding:0;background:repeating-linear-gradient(92deg,#3b2a1c 0 58px,#443021 58px 62px,#34240f 62px 130px) fixed}
+.atlas{max-width:1500px;padding:84px 20px 40px;box-sizing:border-box}
+.atlas section{height:auto;overflow:visible}
+.painting{position:relative;margin: -20px 100px 72px;padding:14px;background:linear-gradient(135deg,#f5d98c,#8a6420 40%,#f5d98c 70%,#8a6420);border-radius:8px;box-shadow:0 30px 60px #000c}
+.painting .art{display:block;width:100%;height:auto;margin:0;aspect-ratio:16/9;object-fit:cover}
+.painting .plate{position:absolute;left:50%;bottom:-32px;translate:-50% 0;display:flex;align-items:center;gap:16px;padding:6px 24px;border-radius:60px;background:#1c1109;border:3px solid #d9b25f;white-space:nowrap}
+.painting .plate img{width:64px;height:64px;margin:0;object-fit:contain}
+.atlas .painting h1{font:700 clamp(1.5rem,5vw,3.2rem) Georgia,serif;text-transform:uppercase;color:#f5e3b3;margin:0}
+.paper{position:relative;margin:56px auto;max-width:760px;padding:32px 40px;color:#3a2817;background:radial-gradient(circle at 35% 20%,#fff9e8,#f0e0ba 70%,#d8be8d);border-radius:4px;box-shadow:0 18px 36px #000b,inset 0 0 40px #8a632455;font-family:Inter,system-ui,sans-serif}
+.paper::before{content:"";position:absolute;top:-12px;left:42%;width:16%;height:26px;background:#f5e3b3cc;rotate:-2deg;box-shadow:0 2px 4px #0006}
+.tilt-left{rotate:-.8deg}
+.tilt-right{rotate:.8deg}
+.atlas .paper h2{margin:4px 0 8px;font:700 1.9rem Georgia,serif;color:#6b3410}
+.paper p{margin:8px 0;line-height:1.8;text-transform:none;font-size:1.05rem}
+.paper small{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a5a1f}
+.paper .sprig{position:absolute;right:-34px;top:-30px;width:80px;height:auto;margin:0;rotate:24deg}
+.archon-file{display:flex;gap:32px;align-items:center;max-width:900px}
+.archon-file .portrait{width:min(300px,40%);height:auto;margin:0;padding:10px 10px 28px;background:#fffaf0;box-shadow:0 10px 24px #0007;rotate:-3deg}
+.atlas .label{margin:56px auto 20px;width:fit-content;padding:8px 28px;font:700 1.rem Georgia,serif;color:#3a2817;background:#f0e0ba;box-shadow:0 8px 18px #0009;rotate:-1deg}
+.atlas .places>h2{width:fit-content;margin:0 auto 8px;padding:8px 28px;background:#f0e0ba;color:#3a2817;font:700 1.6rem Georgia,serif;box-shadow:0 8px 18px #0009}
+.atlas .wheel{border:8px solid #2a1a0e;outline:2px solid #d9b25f;box-shadow:0 30px 60px #000c}
+.ways{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin:56px 0 24px}
+.tag{padding:14px 30px 14px 42px;color:#3a2817;background:#f0e0ba;text-decoration:none;font:700 1.1rem Georgia,serif;clip-path:polygon(16px 0,100% 0,100% 100%,16px 100%,0 50%);transition:translate .2s}
+.tag:hover,.tag:focus-visible{translate:0 -4px;background:#fff9e8}
+.atlas footer{text-align:center;color:#e8d9b5;font:400 .85rem Inter,system-ui,sans-serif}
+@media (max-width:700px){
+.atlas{padding:72px 10px 30px}
+.painting{padding:6px;margin-bottom:56px}
+.painting .plate{bottom:-24px;gap:8px;padding:4px 12px}
+.painting .plate img{width:34px;height:34px}
+.paper{padding:24px 18px;margin:40px auto}
+.paper .sprig{right:-6px;width:52px}
+.archon-file{flex-direction:column}
+.archon-file .portrait{width:70%}
+}
+/* The site's global section rules would squash these sheets on phones. */
+html:has(.atlas),body:has(.atlas){overflow-x:clip}
+.atlas .paper,.atlas .painting{box-sizing:border-box;width:auto}
+.atlas section.wheel{box-sizing:border-box}
+.atlas section.paper{display:block}
+.atlas section.paper.archon-file{display:flex}
+@media (max-width:700px){.atlas section.paper.archon-file{flex-direction:column}.atlas .paper .sprig{right:0}}

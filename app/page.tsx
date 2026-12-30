@@ -1,5 +1,5 @@
-import Home from "./Home";
+import Book from "./book/Book";
 
 export default function Page() {
-  return <Home />;
+  return <Book />;
 }

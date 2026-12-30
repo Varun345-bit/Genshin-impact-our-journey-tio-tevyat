@@ -4,7 +4,7 @@ import Link from "next/link";
 import { regions } from "./data/regions";
 
 export default function Nav() {
-  if (usePathname() === "/") return null;
+  if (["/", "/book"].includes(usePathname())) return null;
   return (
     <nav>
       <Link href="/">Home</Link>

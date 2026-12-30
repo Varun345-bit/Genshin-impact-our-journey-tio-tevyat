@@ -37,7 +37,7 @@ export default function Title() {
     };
 
     const build = () => {
-      if (!logos.every((img) => img.complete && img.width)) return;
+      if (!canvas.clientWidth || !logos.every((img) => img.complete && img.width)) return;
       const w = (canvas.width = canvas.clientWidth), h = (canvas.height = canvas.clientHeight);
       // Change these numbers to resize the logos.
       shapes = [

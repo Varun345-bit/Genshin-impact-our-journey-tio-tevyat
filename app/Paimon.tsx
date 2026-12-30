@@ -29,6 +29,13 @@ export default function Paimon() {
     return () => clearTimeout(timer);
   }, [line, spot]);
 
+  // Pages of the journal can also give Paimon a line.
+  useEffect(() => {
+    const say = (e: Event) => { setLine((e as CustomEvent<string>).detail); setSpot((n) => n + 1); };
+    addEventListener("paimon", say);
+    return () => removeEventListener("paimon", say);
+  }, []);
+
   return (
     <div className={`guide spot-${spot % 4}`}>
       {!quiet && line && <p key={line} aria-live="polite">{line}</p>}

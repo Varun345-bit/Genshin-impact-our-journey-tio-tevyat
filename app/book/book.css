@@ -18,15 +18,27 @@ body:has(.journal){margin:0;padding:0;background:#1d130b}
 .base::before{right:calc(100% - 6px);width:calc(16px * var(--read) * var(--open) + 6px * var(--open));border-radius:8px 0 0 8px}
 .ribbon{position:absolute;left:calc(50% - 10px);bottom:-52px;width:20px;height:80px;background:linear-gradient(#a11d2f,#d9394d);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);z-index:60;opacity:var(--open)}
 /* cover, in the style of the books in the game */
-.cover{border-radius:6px 18px 18px 6px;background:radial-gradient(circle at 55% 40%,#2a96a0,#0f4a57 55%,#082a35);border:4px solid #d9b25f;box-shadow:inset 0 0 0 10px #0b3a46,inset 0 0 0 12px #f5e3b3aa,inset 0 0 60px #000a}
+.cover {
+  border-radius: 6px 18px 18px 6px;
+
+  background:
+    url("/art/Golden Celestial-Palace-Gate.webp")      -30% 98% / 105% 83% no-repeat,
+    radial-gradient(circle at 55% 40%, #2a96a0, #0f4a57 55%, #082a35);
+
+  border: 4px solid #d9b25f;
+
+  box-shadow:
+    inset 0 0 0 10px #0b3a46,
+    inset 0 0 0 12px #f5e3b3aa,
+    inset 0 0 60px #000a;
+}
 .cover .spine{position:absolute;left:0;top:0;bottom:0;width:46px;background:repeating-linear-gradient(180deg,transparent 0 17%,#d9b25f 17% 18.5%,transparent 18.5% 20%),linear-gradient(90deg,#06212a,#17606b 45%,#06212a);border-right:3px solid #d9b25f}
-.corner{position:absolute;width:clamp(60px,9vw,130px);fill:none;stroke:#f5e3b3;stroke-width:2.2;stroke-linecap:round}
+.corner{position:absolute;width:clamp(60px,9vw,130px);fill:none;stroke:#eaaf0cd8;stroke-width:2.2;stroke-linecap:round; z-index:2;}
 .corner:nth-of-type(1){top:20px;left:58px}
 .corner:nth-of-type(2){top:20px;right:20px;transform:scaleX(-1)}
-.corner:nth-of-type(3){bottom:20px;left:58px;transform:scaleY(-1)}
-.corner:nth-of-type(4){bottom:20px;right:20px;transform:scale(-1)}
-.cover .title{position:absolute;inset:30px 30px 30px 60px;height:auto}
-.cover .open{position:absolute;bottom:48px;left:46px;right:0;text-align:center;color:#f5e3b3;font:600 1rem Georgia,serif;letter-spacing:.2em}
+.corner:nth-of-type(3){top:20px;left:58px}
+.corner:nth-of-type(4){top:20px;right:20px;transform:scaleX(-1)}
+.cover .title{position:absolute;inset:30px 30px 30px 60px;height:auto;z-index:2;}
 .single{width:min(440px,90vw);height:80svh;transform:none}
 .single .base,.single .sheet{left:0;width:100%}
 .single .board{left:-14px;right:-14px}
@@ -116,4 +128,19 @@ body:has(.journal) .guide p{display:none}
 .table-stuff .anemo{left:auto;right:3vw;bottom:12vh;width:15vw}
 .table-stuff .lantern{right:auto;left:40vw;top:1vh;bottom:auto;width:16vw}
 }
+/* .cover-art {
+  position: absolute;
+  left: 53%;
+  bottom: 2%;
+  transform: translateX(-50%);
+
+  width: 100%;
+  height: 83%;
+
+  object-fit: contain;
+  object-position: center bottom;
+
+  pointer-events: none;
+  z-index: 0;
+} */
 

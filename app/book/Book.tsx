@@ -92,7 +92,6 @@ export default function Book() {
       <span className="spine" />
       <Corner /><Corner /><Corner /><Corner />
       <Title />
-      <span className="open">Scroll to open</span>
     </div>
   );
 

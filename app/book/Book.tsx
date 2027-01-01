@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import Title from "../Title";
 import Table from "./Table";
 import { spreads } from "./pages";
+import { curl } from "./curl";
 import "./book.css";
 
 // Corner flourish for the cover, drawn once and mirrored into the four corners.
@@ -29,7 +30,8 @@ export default function Book() {
       <button className="sound" onClick={() => setMuted(!muted)}>{muted ? "Sound on" : "Sound off"}</button>
     </>
   );
-  const list = spreads(film);
+  // Phones show one page at a time, so long openings become two pages there.
+  const list = spreads(film).flatMap((s) => (phone && s.split ? [{ ...s, right: null }, { ...s, left: null }] : [s]));
   const count = list.length;
 
   useEffect(() => {
@@ -43,30 +45,44 @@ export default function Book() {
   // Scrolling turns the pages, forwards and backwards.
   useEffect(() => {
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const root = ref.current!;
+    const target = () => Math.max(0, scrollY - root.offsetTop) / ((root.offsetHeight - innerHeight) / count);
+    let shown = target();
     let frame = 0;
-    const turn = () => {
-      frame = 0;
-      const root = ref.current!;
-      const step = (root.offsetHeight - innerHeight) / count;
-      const p = Math.max(0, scrollY - root.offsetTop) / step;
+
+    const draw = () => {
+      // Ease towards the scroll position, so a page has some weight to it.
+      shown += (target() - shown) * (still ? 1 : 0.14);
+      if (Math.abs(target() - shown) < 0.002) shown = target();
       let open = 0;
       root.querySelectorAll<HTMLElement>(".sheet").forEach((sheet, i) => {
-        // Each opening rests for most of its step, then the page turns.
-        let t = Math.min(1, Math.max(0, (p - i - 0.45) / 0.55));
+        // Each opening rests for a while, then the page turns.
+        let t = Math.min(1, Math.max(0, (shown - i - 0.35) / 0.65));
         t = still ? Math.round(t) : t * t * (3 - 2 * t);
-        sheet.style.transform = `rotateY(${-180 * t}deg)`;
         sheet.style.zIndex = String(t > 0.5 ? i + 1 : count - i);
-        sheet.style.setProperty("--shade", String(Math.sin(t * Math.PI)));
+        if (i === 0) {
+          // The hard cover stays stiff.
+          sheet.style.transform = `rotateY(${-180 * t}deg)`;
+          root.style.setProperty("--open", String(t));
+        } else {
+          sheet.style.transform = `rotateY(${t > 0.5 ? -180 : 0}deg)`;
+          curl(sheet, t);
+        }
         if (t > 0.5) open = i + 1;
-        if (i === 0) root.style.setProperty("--open", String(t));
       });
       setAt(open);
+      frame = shown === target() ? 0 : requestAnimationFrame(draw);
     };
-    const onScroll = () => { frame ||= requestAnimationFrame(turn); };
-    turn();
-    addEventListener("scroll", onScroll, { passive: true });
-    addEventListener("resize", onScroll);
-    return () => { removeEventListener("scroll", onScroll); removeEventListener("resize", onScroll); cancelAnimationFrame(frame); };
+    const wake = () => { frame ||= requestAnimationFrame(draw); };
+    draw();
+    addEventListener("scroll", wake, { passive: true });
+    addEventListener("resize", wake);
+    return () => {
+      removeEventListener("scroll", wake);
+      removeEventListener("resize", wake);
+      cancelAnimationFrame(frame);
+      root.querySelectorAll<HTMLElement>(".sheet").forEach((sheet) => curl(sheet, 0));
+    };
   }, [count, phone]);
 
   useEffect(() => {
@@ -109,9 +125,10 @@ export default function Book() {
         <Table />
         <div className={`book ${phone ? "single" : ""}`} style={{ "--read": at / count } as React.CSSProperties}>
           <div className="board" />
+          <div className="binding" />
           <div className="base">{page(count, "face front page", phone ? <>{last.left}{last.right}</> : last.right)}</div>
           {sheets.map((s, i) => (
-            <div className="sheet" key={`${phone}-${i}`}>{s.front}{s.back}</div>
+            <div className={i ? "sheet" : "sheet hard"} key={`${phone}-${i}`}>{s.front}{s.back}{!i && <span className="edge" />}</div>
           ))}
           <div className="ribbon" />
         </div>

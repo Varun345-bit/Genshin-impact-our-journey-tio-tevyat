@@ -5,7 +5,9 @@ import Places from "./Places";
 import Particles from "./Particles";
 import Wheel from "./Wheel";
 import { regions } from "../data/regions";
-import characters from "../data/characters.json";
+import generated from "../data/characters.json";
+import extra from "../data/extra-characters.json";
+import { flowers } from "../data/flower";
 import "./atlas.css";
 
 export const dynamicParams = false;
@@ -15,6 +17,9 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
   const { region } = await params;
   const g = regions.find((x) => x.slug === region);
   if (!g) notFound();
+  const regionFlowers = flowers[g.slug as keyof typeof flowers];
+  // Characters you add by hand live in extra-characters.json, so "npm run characters" keeps them.
+  const characters = [...generated.filter((c) => !extra.some((e) => e.name === c.name)), ...extra];
   const cast = characters.filter((c) => c.region === g.name);
   const nextRegion = regions[regions.indexOf(g) + 1];
   // Nod-Krai uses the Moon Wheel instead of an elemental Vision.
@@ -34,12 +39,21 @@ export default async function RegionPage({ params }: { params: Promise<{ region:
       </header>
 
       {g.lore && (
-        <section className="paper tilt-left">
-          <img className="sprig" src="/desk/inteyvat.png" alt="" />
-          <small>Field notes</small>
-          <p>{g.lore}</p>
-        </section>
-      )}
+  <section className="paper tilt-left">
+
+    {regionFlowers?.first && (
+      <img
+        className="sprig"
+        src={regionFlowers.first}
+        alt=""
+        style={{ transform: "rotate(-5deg)" }}
+      />
+    )}
+
+    <small>Field notes</small>
+    <p>{g.lore}</p>
+  </section>
+)}
 
       {g.archon && (
         <section className="paper archon-file" data-paimon={`Meet ${g.archon.name}!`}>

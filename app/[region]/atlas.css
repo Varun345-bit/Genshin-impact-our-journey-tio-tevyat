@@ -14,7 +14,7 @@ body:has(.atlas){margin:0;padding:0;background:repeating-linear-gradient(92deg,#
 .atlas .paper h2{margin:4px 0 8px;font:700 1.9rem Georgia,serif;color:#6b3410}
 .paper p{margin:8px 0;line-height:1.8;text-transform:none;font-size:1.05rem}
 .paper small{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a5a1f}
-.paper .sprig{position:absolute;right:-34px;top:-30px;width:80px;height:auto;margin:0;rotate:24deg}
+.paper .sprig{position:absolute;right:-40px;top:-50px;width:100px;height:auto;margin:0;rotate:0deg}
 .archon-file{display:flex;gap:32px;align-items:center;max-width:900px}
 .archon-file .portrait{width:min(300px,40%);height:auto;margin:0;padding:10px 10px 28px;background:#fffaf0;box-shadow:0 10px 24px #0007;rotate:-3deg}
 .atlas .label{margin:56px auto 20px;width:fit-content;padding:8px 28px;font:700 1.rem Georgia,serif;color:#3a2817;background:#f0e0ba;box-shadow:0 8px 18px #0009;rotate:-1deg}

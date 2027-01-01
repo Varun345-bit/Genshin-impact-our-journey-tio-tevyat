@@ -2366,24 +2366,4 @@
    "https://act-webstatic.hoyoverse.com/upload/contentweb/2022/07/22/e699d7e2413ed5dfb384ee48c2b872d3_2081056854784197634.png"
   ]
  }
-,{
-  "name": "Zibai",
-  "region": "Liyue",
-  "element": "Geo",
-  "weapon": "sword",
-  "title": "White Horse's Fleeting Spring",
-  "description":"She was once an Angel who served as a Moon Envoy of the Lunar Palace and governed the civilization of Lang-Gan, worshipped as the God of Soil and Grain before Lang-Gan's destruction, eventually becoming one of the Eight Adepts. ",
-  "rarity": 5,
-  "icons": [
-   "https://upload-os-bbs.mihoyo.com/game_record/genshin/character_icon/UI_AvatarIcon_Zibai.png",
-   "https://enka.network/ui/UI_AvatarIcon_Zibai.png",
-   "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Zibai.png",
-   "https://bbs.hoyolab.com/hoyowiki/picture/character/Zibai_icon.png"
-  ],
-  "splashes": [
-   "https://gi.yatta.moe/assets/UI/UI_Gacha_AvatarImg_Zibai.png",
-   "https://enka.network/ui/UI_Gacha_AvatarImg_Zibai.png",
-   "https://act-webstatic.hoyoverse.com/upload/contentweb/2026/02/03/e699d7e2413ed5dfb384ee48c2b872d3_2081056854784197634.png"
-  ]
- }
- ]
+]
